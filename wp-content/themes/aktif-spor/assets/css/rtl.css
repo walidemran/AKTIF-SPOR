@@ -1,0 +1,206 @@
+/* ===================================================
+   AKTİF SPOR — RTL (Arapça) desteği
+   =================================================== */
+
+/* Body yönü ve hizalama */
+html[dir="rtl"] body {
+	direction: rtl;
+	text-align: right;
+}
+
+/* Header ve navigasyon */
+html[dir="rtl"] .site-header {
+	flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .site-navigation {
+	direction: rtl;
+}
+
+/* Ana içerik metin yönü */
+html[dir="rtl"] .entry-content,
+html[dir="rtl"] .as-page-cards,
+html[dir="rtl"] .as-section,
+html[dir="rtl"] .as-hero-inner,
+html[dir="rtl"] .wp-block-group,
+html[dir="rtl"] .wp-block-post-content {
+	direction: rtl;
+}
+
+/* Liste boşlukları */
+html[dir="rtl"] .entry-content ul,
+html[dir="rtl"] .entry-content ol,
+html[dir="rtl"] .wp-block-list {
+	padding-left: initial;
+	padding-right: 1.5em;
+}
+
+/* Kart içeriği ve form hizalama */
+html[dir="rtl"] .as-page-card,
+html[dir="rtl"] .as-rezervasyon-form,
+html[dir="rtl"] .as-uyelik-form,
+html[dir="rtl"] .as-paketler,
+html[dir="rtl"] .as-pdef {
+	text-align: right;
+}
+
+html[dir="rtl"] input,
+html[dir="rtl"] textarea,
+html[dir="rtl"] select {
+	text-align: right;
+}
+
+/* Bildirim ve mesaj ikonları */
+html[dir="rtl"] .a11y-toolbar {
+	right: auto;
+	left: 1rem;
+}
+html[dir="rtl"] .a11y-toolbar-panel {
+	right: auto;
+	left: 0;
+}
+
+/* ===================================================
+   Başlık (header) — koyu şerit metni asla örtmez
+   =================================================== */
+
+html[dir="rtl"] header.wp-block-template-part {
+	inset-inline: 0;
+}
+
+html[dir="rtl"] header.site-header {
+	background-color: var(--as-slate);
+	background-image:
+		linear-gradient(270deg, rgba(255, 87, 34, 0.18), transparent 24%, transparent 76%, rgba(14, 165, 233, 0.18)),
+		repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.045) 0 1px, transparent 1px 96px);
+	color: var(--as-paper);
+	direction: rtl;
+	text-align: right;
+}
+
+html[dir="rtl"] .site-header .wp-block-site-title a,
+html[dir="rtl"] .site-header .as-header-account,
+html[dir="rtl"] .site-header .as-lang-switcher a,
+html[dir="rtl"] .site-navigation > li > a,
+html[dir="rtl"] .as-nav-trigger {
+	color: var(--as-paper);
+}
+
+html[dir="rtl"] .as-nav-dropdown {
+	left: auto;
+	right: 0;
+	text-align: right;
+}
+
+html[dir="rtl"] .as-nav-dropdown::before {
+	inset: 0 0 0 auto;
+	border-radius: 0 14px 14px 0;
+}
+
+html[dir="rtl"] .as-nav-dropdown a {
+	padding: 0.55rem 0.85rem 0.55rem 0.7rem;
+}
+
+html[dir="rtl"] .as-nav-dropdown a:hover,
+html[dir="rtl"] .as-nav-dropdown a:focus-visible {
+	padding-left: 0.7rem;
+	padding-right: 1rem;
+}
+
+/* ===================================================
+   Hero — Arapça satır aralığı ve hizalama
+   =================================================== */
+
+html[dir="rtl"] .as-hero-copy,
+html[dir="rtl"] .as-hero-title,
+html[dir="rtl"] .as-hero-lead,
+html[dir="rtl"] .as-hero-eyebrow {
+	direction: rtl;
+	text-align: right;
+}
+
+html[dir="rtl"] .as-hero-title {
+	/* Arapça diyakritikler dar satır aralığında üst satıra taşıyordu. */
+	line-height: 1.28;
+	letter-spacing: 0;
+	word-break: normal;
+	overflow-wrap: break-word;
+	margin: 0;
+}
+
+html[dir="rtl"] .as-hero-eyebrow {
+	line-height: 1.6;
+	letter-spacing: 0;
+	text-transform: none;
+	margin-bottom: 0.55rem;
+}
+
+html[dir="rtl"] .as-hero-lead {
+	line-height: 1.85;
+	margin-top: 0.85rem;
+	margin-bottom: 0;
+}
+
+html[dir="rtl"] .as-hero-actions {
+	direction: rtl;
+	justify-content: flex-start;
+}
+
+/* ===================================================
+   Bölüm başlıkları, kartlar, bilgi ve iletişim
+   =================================================== */
+
+html[dir="rtl"] .as-section-title,
+html[dir="rtl"] .as-feature,
+html[dir="rtl"] .as-feature-title,
+html[dir="rtl"] .as-feature-text,
+html[dir="rtl"] .as-branch,
+html[dir="rtl"] .as-branch-title,
+html[dir="rtl"] .as-branch-text,
+html[dir="rtl"] .as-step,
+html[dir="rtl"] .as-step-title,
+html[dir="rtl"] .as-step-text,
+html[dir="rtl"] .as-testimonial,
+html[dir="rtl"] .as-faq-item,
+html[dir="rtl"] .as-amenity,
+html[dir="rtl"] .as-amenity-label,
+html[dir="rtl"] .as-page-card,
+html[dir="rtl"] .as-page-card-title,
+html[dir="rtl"] .as-page-kv,
+html[dir="rtl"] .as-trainer-card,
+html[dir="rtl"] .as-trainer-summary,
+html[dir="rtl"] .as-info,
+html[dir="rtl"] .as-info-card,
+html[dir="rtl"] .as-cta,
+html[dir="rtl"] .as-cta-title,
+html[dir="rtl"] .as-cta-text {
+	direction: rtl;
+	text-align: right;
+}
+
+html[dir="rtl"] .as-feature,
+html[dir="rtl"] .as-branch,
+html[dir="rtl"] .as-info-card {
+	align-items: flex-start;
+}
+
+html[dir="rtl"] .as-trainer-tags,
+html[dir="rtl"] .as-trainer-actions {
+	direction: rtl;
+	justify-content: flex-start;
+}
+
+html[dir="rtl"] .as-trainer-tag {
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+html[dir="rtl"] .as-section-title {
+	/* Başlık altındaki vurgu çizgisi sağdan başlasın. */
+	background-position: right bottom;
+}
+
+html[dir="rtl"] .as-video-caption {
+	direction: rtl;
+	text-align: right;
+}

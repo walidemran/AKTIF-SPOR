@@ -1,0 +1,951 @@
+/* ===================================================
+   AKTİF SPOR — Premium UI v6 (3D, video, mikro etkileşim)
+   Açık atletik yüzeyler + koyu sahne. Renkler --as-* katmanından,
+   gerektiğinde --wp--preset--color--* üzerinden gelir.
+   =================================================== */
+
+/* ---------- Temel yardımcılar ---------- */
+.as-premium-root {
+	position: relative;
+	overflow: hidden;
+}
+
+.as-glass {
+	background-color: var(--as-glass);
+	background-image: linear-gradient(150deg, rgba(255, 255, 255, 0.94), rgba(241, 245, 249, 0.68));
+	backdrop-filter: blur(14px) saturate(135%);
+	-webkit-backdrop-filter: blur(14px) saturate(135%);
+	border: 1px solid rgba(255, 255, 255, 0.82);
+	box-shadow: var(--as-shadow-sm);
+}
+
+.as-glass--dark {
+	background-color: rgba(15, 23, 42, 0.62);
+	background-image: linear-gradient(150deg, rgba(30, 43, 69, 0.78), rgba(11, 18, 32, 0.7));
+	border-color: rgba(255, 255, 255, 0.16);
+	color: #f8fafc;
+}
+
+.as-glow {
+	box-shadow: 0 0 0 1px rgba(255, 87, 34, 0.28), var(--as-glow-orange);
+}
+
+/* ---------- 3D sahne ---------- */
+.as-scene-3d {
+	position: relative;
+	perspective: 1200px;
+	perspective-origin: 50% 40%;
+	transform-style: preserve-3d;
+	min-height: 420px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	border-radius: 24px;
+	background-color: var(--as-slate);
+	background-image:
+		radial-gradient(760px 400px at 18% 6%, rgba(255, 87, 34, 0.28), transparent 62%),
+		radial-gradient(700px 380px at 88% 92%, rgba(14, 165, 233, 0.26), transparent 62%),
+		repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.045) 0 1px, transparent 1px 88px);
+}
+
+.as-cube {
+	position: relative;
+	width: 220px;
+	height: 220px;
+	transform-style: preserve-3d;
+	animation: as-cube-spin 14s linear infinite;
+	will-change: transform;
+}
+
+.as-cube-face {
+	position: absolute;
+	width: 220px;
+	height: 220px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	gap: 0.6rem;
+	border-radius: 18px;
+	background:
+		radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.2), transparent 46%),
+		linear-gradient(145deg, rgba(30, 43, 69, 0.96), rgba(15, 23, 42, 0.98) 58%, rgba(11, 18, 32, 0.99));
+	border: 1px solid rgba(255, 87, 34, 0.42);
+	color: #f8fafc;
+	backface-visibility: hidden;
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.16),
+		inset 0 -20px 40px rgba(0, 0, 0, 0.3),
+		inset 0 0 40px rgba(255, 87, 34, 0.1),
+		0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.as-cube-face .as-icon {
+	width: 3.2em;
+	height: 3.2em;
+	color: var(--as-orange-2);
+}
+
+.as-cube-face span {
+	font-size: 0.95rem;
+	font-weight: 800;
+	letter-spacing: 0.04em;
+}
+
+.as-cube-face--front  { transform: translateZ(110px); }
+.as-cube-face--back   { transform: rotateY(180deg) translateZ(110px); }
+.as-cube-face--right  { transform: rotateY(90deg) translateZ(110px); }
+.as-cube-face--left   { transform: rotateY(-90deg) translateZ(110px); }
+.as-cube-face--top    { transform: rotateX(90deg) translateZ(110px); }
+.as-cube-face--bottom { transform: rotateX(-90deg) translateZ(110px); }
+
+@keyframes as-cube-spin {
+	0%   { transform: rotateX(-12deg) rotateY(0deg); }
+	100% { transform: rotateX(-12deg) rotateY(360deg); }
+}
+
+.as-scene-3d .as-particle {
+	position: absolute;
+	border-radius: 50%;
+	pointer-events: none;
+	background: radial-gradient(circle, rgba(255, 87, 34, 0.85), transparent 70%);
+	animation: as-float 6s ease-in-out infinite;
+}
+
+@keyframes as-float {
+	0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.6; }
+	50%      { transform: translate3d(0, -24px, 0); opacity: 1; }
+}
+
+/* ---------- 3D tilt kartlar ---------- */
+.as-tilt {
+	position: relative;
+	transform-style: preserve-3d;
+	transition: transform 0.14s ease-out, box-shadow 0.22s ease;
+	will-change: transform;
+}
+
+.as-tilt .as-tilt-layer {
+	transform: translateZ(26px);
+}
+
+.as-tilt-glare {
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+	pointer-events: none;
+	opacity: 0;
+	background: radial-gradient(circle at var(--as-glare-x, 50%) var(--as-glare-y, 50%), rgba(255, 255, 255, 0.55), transparent 58%);
+	transition: opacity 0.2s ease;
+	z-index: 4;
+}
+
+.as-tilt:hover .as-tilt-glare,
+.as-tilt:focus-within .as-tilt-glare {
+	opacity: 1;
+}
+
+/* ---------- Video oynatıcı ---------- */
+.as-video {
+	position: relative;
+	border-radius: 20px;
+	overflow: hidden;
+	background-color: var(--as-ink);
+	aspect-ratio: 16 / 9;
+	min-height: 0;
+	box-shadow: 0 20px 48px rgba(11, 18, 32, 0.42), inset 0 0 0 1px rgba(255, 87, 34, 0.18);
+}
+
+.as-video--compact {
+	aspect-ratio: 16 / 9;
+	min-height: 0;
+}
+
+.as-video-player {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	background: var(--as-ink);
+}
+
+.as-video--real .as-video-player {
+	display: block;
+}
+
+.as-video video {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	background: var(--as-ink);
+}
+
+.as-video-canvas {
+	display: none;
+	width: 100%;
+	height: 100%;
+}
+
+.as-video-overlay {
+	position: absolute;
+	inset: auto 0 0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	padding: 1.1rem 1.25rem;
+	background: linear-gradient(180deg, transparent, rgba(11, 18, 32, 0.78) 78%);
+	pointer-events: none;
+	z-index: 2;
+}
+
+.as-video-overlay .as-video-title {
+	margin: 0;
+}
+
+.as-video-overlay .as-video-controls {
+	pointer-events: auto;
+}
+
+.as-video-overlay .as-video-btn--play {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.as-video-title {
+	color: #f8fafc;
+	font-size: clamp(1.15rem, 2.2vw, 1.6rem);
+	margin: 0 0 0.35rem;
+	text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+.as-video-controls {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	pointer-events: auto;
+}
+
+.as-video-btn {
+	width: 46px;
+	height: 46px;
+	border-radius: 50%;
+	border: none;
+	background-color: var(--as-orange);
+	background-image: linear-gradient(130deg, var(--as-orange), var(--as-orange-2));
+	color: #ffffff;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	font-size: 1rem;
+	box-shadow: var(--as-glow-orange);
+	z-index: 6;
+	transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.as-video-btn:hover,
+.as-video-btn:focus-visible {
+	transform: scale(1.06);
+	box-shadow: 0 20px 46px rgba(249, 115, 22, 0.48);
+}
+
+.as-video-progress {
+	flex: 1;
+	height: 6px;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.28);
+	overflow: hidden;
+}
+
+.as-video-progress-bar {
+	height: 100%;
+	width: 0%;
+	background-image: linear-gradient(90deg, var(--as-orange), var(--as-orange-2));
+	transition: width 0.1s linear;
+}
+
+.as-video-time {
+	color: #f8fafc;
+	font-size: 0.85rem;
+	font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 3D galeri karusel ---------- */
+.as-carousel-3d {
+	position: relative;
+	perspective: 1400px;
+	height: 380px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+
+.as-carousel-3d-track {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	transform-style: preserve-3d;
+}
+
+.as-carousel-3d-item {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 260px;
+	height: 320px;
+	margin: -160px 0 0 -130px;
+	border-radius: 18px;
+	overflow: hidden;
+	background: var(--as-surface-2);
+	box-shadow: 0 18px 44px rgba(11, 18, 32, 0.32);
+	border: 1px solid rgba(255, 255, 255, 0.16);
+	transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.6s ease;
+	will-change: transform, opacity;
+}
+
+.as-carousel-3d-item img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.as-carousel-3d-nav {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	border: 1px solid rgba(255, 255, 255, 0.22);
+	background-color: var(--as-slate);
+	color: #ffffff;
+	cursor: pointer;
+	font-size: 1.1rem;
+	z-index: 5;
+	transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.as-carousel-3d-nav:hover,
+.as-carousel-3d-nav:focus-visible {
+	background-color: var(--as-orange);
+	transform: translateY(-50%) scale(1.06);
+}
+
+.as-carousel-3d-nav--prev { left: 1rem; }
+.as-carousel-3d-nav--next { right: 1rem; }
+
+/* ---------- Scroll reveal ---------- */
+.as-reveal {
+	opacity: 0;
+	transform: translateY(28px);
+	transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.as-reveal.is-visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+/* ---------- Magnetic düğme ---------- */
+.as-magnetic {
+	display: inline-block;
+	transition: transform 0.18s ease-out;
+	will-change: transform;
+}
+
+/* ---------- Ripple ---------- */
+.as-ripple {
+	position: relative;
+	overflow: hidden;
+}
+
+.as-ripple .as-ripple-wave {
+	position: absolute;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.45);
+	transform: scale(0);
+	animation: as-ripple 0.6s ease-out;
+	pointer-events: none;
+}
+
+@keyframes as-ripple {
+	to { transform: scale(4); opacity: 0; }
+}
+
+/* ---------- Animasyonlu sayaç ---------- */
+.as-counter {
+	display: inline-block;
+	font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Parallax ---------- */
+.as-parallax {
+	will-change: transform;
+}
+
+/* ---------- Reduced motion / transparency ---------- */
+@media (prefers-reduced-motion: reduce) {
+	.as-cube { animation: none; }
+	.as-particle { animation: none; }
+	.as-reveal { opacity: 1; transform: none; transition: none; }
+	.as-tilt { transition: none; transform: none !important; }
+	.as-carousel-3d-item { transition: none; }
+	.as-ripple .as-ripple-wave { animation: none; }
+	.as-inner-orb { animation: none; }
+	.as-sport-icon { animation: none; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+	.as-glass {
+		background: var(--as-surface-2);
+		backdrop-filter: none;
+		-webkit-backdrop-filter: none;
+	}
+}
+
+/* ---------- Medya rotator (otomatik + manuel) ---------- */
+.as-rotator {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 3 / 2;
+	overflow: hidden;
+	border-radius: 20px;
+	box-shadow: 0 20px 46px rgba(11, 18, 32, 0.36);
+	background: var(--as-ink);
+}
+
+.as-rotator-slide {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 20px;
+	opacity: 0;
+	transform: scale(1.06);
+	transition: opacity 0.9s ease, transform 0.9s ease;
+	pointer-events: none;
+	filter: saturate(1.12) contrast(1.06);
+}
+
+.as-rotator-slide.is-active {
+	opacity: 1;
+	transform: scale(1);
+}
+
+.as-rotator-nav {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	border: 1px solid rgba(255, 255, 255, 0.4);
+	background: rgba(11, 18, 32, 0.55);
+	backdrop-filter: blur(6px);
+	-webkit-backdrop-filter: blur(6px);
+	color: #ffffff;
+	font-size: 1.3rem;
+	line-height: 1;
+	cursor: pointer;
+	z-index: 3;
+	transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.as-rotator-nav--prev { left: 0.75rem; }
+.as-rotator-nav--next { right: 0.75rem; }
+
+.as-rotator-nav:hover,
+.as-rotator-nav:focus-visible {
+	background-color: var(--as-orange);
+	transform: translateY(-50%) scale(1.06);
+}
+
+.as-rotator-dots {
+	position: absolute;
+	bottom: 0.6rem;
+	left: 0;
+	right: 0;
+	display: flex;
+	gap: 0.4rem;
+	justify-content: center;
+	z-index: 3;
+}
+
+.as-rotator-dot {
+	width: 11px;
+	height: 11px;
+	border-radius: 999px;
+	border: 1px solid rgba(255, 255, 255, 0.7);
+	background: rgba(11, 18, 32, 0.55);
+	cursor: pointer;
+	padding: 0;
+	transition: transform 0.16s ease, background-color 0.16s ease;
+}
+
+.as-rotator-dot.is-active {
+	background-color: var(--as-orange);
+	border-color: var(--as-orange);
+	transform: scale(1.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.as-rotator-slide { transition: none; transform: none; }
+}
+
+/* ---------- Fotoğraf ön işleme ---------- */
+.as-page-photo {
+	filter: saturate(1.14) contrast(1.05) brightness(0.98);
+	border-radius: 14px;
+	box-shadow: 0 14px 32px rgba(11, 18, 32, 0.3);
+}
+
+.as-page-photo-kapsayici {
+	position: relative;
+	overflow: hidden;
+	border-radius: 16px;
+}
+
+.as-page-photo-kapsayici::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(135deg, rgba(255, 87, 34, 0.16), transparent 46%, rgba(11, 18, 32, 0.42));
+	pointer-events: none;
+}
+
+.as-page-photo-kapsayici .wp-post-image,
+.as-page-photo-kapsayici img {
+	width: 100%;
+	height: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	display: block;
+}
+
+/* Salon vitrin kartları: tek fotoğraf, sabit 16:10 çerçeve.
+   Gerçek görsel yüklenmese bile kutu şişmez. */
+.as-showcase .as-page-card .as-page-photo-kapsayici {
+	flex: 0 0 auto;
+	width: 100%;
+	aspect-ratio: 16 / 10;
+	max-height: 320px;
+}
+
+.as-showcase .as-page-card .as-page-photo-kapsayici .wp-post-image,
+.as-showcase .as-page-card .as-page-photo-kapsayici img {
+	width: 100%;
+	height: 100%;
+	aspect-ratio: auto;
+	object-fit: cover;
+	display: block;
+}
+
+/* ---------- İç sayfa üst görsel kahramanı ---------- */
+.as-inner-hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+	gap: 0.75rem;
+	align-items: stretch;
+}
+
+.as-inner-hero > * {
+	min-width: 0;
+}
+
+.as-inner-hero-media {
+	position: relative;
+	border-radius: 20px;
+	overflow: hidden;
+	min-height: 240px;
+}
+
+.as-inner-hero-media .as-illus {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 20px;
+	filter: saturate(1.14) contrast(1.05) brightness(0.98);
+	box-shadow: 0 20px 46px rgba(11, 18, 32, 0.32);
+}
+
+.as-inner-hero-overlay {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	background: linear-gradient(135deg, rgba(255, 87, 34, 0.14), transparent 42%, rgba(11, 18, 32, 0.44));
+}
+
+.as-inner-orb {
+	position: absolute;
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	right: 12%;
+	top: 18%;
+	background: radial-gradient(circle at 30% 30%, #ffe3d5, #ff8a4d 34%, var(--as-orange) 56%, #b93a12 78%, rgba(11, 18, 32, 0.9) 100%);
+	box-shadow: 0 12px 30px rgba(255, 87, 34, 0.42), inset -8px -10px 18px rgba(0, 0, 0, 0.35), inset 6px 6px 12px rgba(255, 255, 255, 0.28);
+	animation: as-inner-orb-float 6s ease-in-out infinite;
+	transform-style: preserve-3d;
+}
+
+.as-inner-orb--2 {
+	width: 44px;
+	height: 44px;
+	right: 28%;
+	top: 55%;
+	animation-delay: -2s;
+	opacity: 0.85;
+}
+
+.as-inner-orb--3 {
+	width: 28px;
+	height: 28px;
+	right: 8%;
+	top: 60%;
+	animation-delay: -4s;
+	opacity: 0.7;
+}
+
+@keyframes as-inner-orb-float {
+	0%, 100% { transform: translate3d(0, 0, 20px) scale(1); }
+	50%      { transform: translate3d(0, -14px, 30px) scale(1.06); }
+}
+
+.as-inner-hero-video {
+	min-height: 240px;
+}
+
+.as-inner-hero .as-video {
+	width: 100%;
+	max-width: 100%;
+	height: auto;
+}
+
+/* ---------- İç sayfa illüstrasyonu ---------- */
+.as-inner-visual-section .as-illus {
+	max-width: 100%;
+	margin: 0 auto;
+	border-radius: 20px;
+	filter: saturate(1.1) contrast(1.05);
+	box-shadow: 0 18px 38px rgba(11, 18, 32, 0.28);
+}
+
+/* ---------- İç sayfa alt CTA şeridi ---------- */
+.as-page-cta {
+	position: relative;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	margin: clamp(1.25rem, 2.6vw, 2rem) 0 0;
+	padding: clamp(1.1rem, 2.4vw, 1.8rem) clamp(1.15rem, 2.8vw, 2.1rem);
+	border-radius: 22px;
+	background-color: var(--as-slate);
+	background-image:
+		radial-gradient(620px 280px at 8% 0%, rgba(255, 87, 34, 0.3), transparent 62%),
+		radial-gradient(620px 280px at 94% 110%, rgba(14, 165, 233, 0.28), transparent 62%),
+		linear-gradient(135deg, #0b1220, var(--as-slate) 58%, #16233d);
+	color: #f8fafc;
+	box-shadow: var(--as-shadow-lg);
+	overflow: hidden;
+}
+
+.as-page-cta::after {
+	content: '';
+	position: absolute;
+	inset: auto 0 0;
+	height: 3px;
+	background: linear-gradient(90deg, var(--as-lime), var(--as-cyan) 45%, var(--as-orange-2));
+}
+
+.as-page-cta-copy {
+	min-width: 0;
+}
+
+.as-page-cta-copy h2 {
+	margin: 0 0 0.35rem;
+	color: #ffffff;
+	font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+}
+
+.as-page-cta-copy p {
+	margin: 0;
+	color: rgba(248, 250, 252, 0.8);
+	font-size: 0.95rem;
+}
+
+.as-page-cta-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6rem;
+}
+
+/* ---------- Antrenör kartları (kompakt) ---------- */
+.as-trainer-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.6rem;
+	padding: 0.85rem;
+	border-radius: 20px;
+	background-color: var(--as-paper);
+	background-image: linear-gradient(160deg, #ffffff, var(--as-surface-2));
+	border: 1px solid var(--as-line);
+	box-shadow: var(--as-shadow-sm);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.as-trainer-card:hover,
+.as-trainer-card:focus-within {
+	transform: translateY(-4px);
+	box-shadow: var(--as-shadow);
+}
+
+.as-trainer-card .as-page-photo-kapsayici {
+	border-radius: 14px;
+	flex: 0 0 auto;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	max-height: 320px;
+}
+
+.as-trainer-card .as-page-photo-kapsayici .as-page-photo,
+.as-trainer-card .as-page-photo-kapsayici img {
+	width: 100%;
+	height: 100%;
+	aspect-ratio: auto;
+	max-height: 320px;
+	object-fit: cover;
+	object-position: center top;
+	display: block;
+}
+
+.as-trainer-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.3rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.as-trainer-tag {
+	display: inline-flex;
+	align-items: center;
+	padding: 0.2rem 0.55rem;
+	border-radius: 999px;
+	background: rgba(14, 165, 233, 0.12);
+	color: #0369a1;
+	font-size: 0.72rem;
+	font-weight: 800;
+	letter-spacing: 0.03em;
+	text-transform: uppercase;
+}
+
+.as-trainer-summary {
+	margin: 0;
+	font-size: 0.88rem;
+	line-height: 1.5;
+	color: var(--as-muted);
+	display: -webkit-box;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+.as-trainer-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.45rem;
+	margin-top: auto;
+}
+
+.as-trainer-actions .as-btn {
+	padding: 0.55rem 0.9rem;
+	font-size: 0.84rem;
+}
+
+/* ---------- 3D flip kartları ---------- */
+.as-flip {
+	perspective: 1400px;
+}
+
+.as-flip-inner {
+	position: relative;
+	transform-style: preserve-3d;
+	transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+	min-height: 100%;
+}
+
+.as-flip:hover .as-flip-inner,
+.as-flip:focus-within .as-flip-inner {
+	transform: rotateY(180deg);
+}
+
+.as-page-flip-face {
+	backface-visibility: hidden;
+	-webkit-backface-visibility: hidden;
+}
+
+.as-page-flip-face--back {
+	position: absolute;
+	inset: 0;
+	transform: rotateY(180deg);
+	background-color: var(--as-paper);
+	background-image: linear-gradient(155deg, #ffffff, var(--as-surface-2));
+	border: 1px solid var(--as-line);
+	border-radius: 16px;
+	padding: 0.9rem;
+	color: var(--as-slate);
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	box-sizing: border-box;
+	overflow: auto;
+}
+
+/* ---------- Animasyonlu 3D spor ikonları ---------- */
+.as-sport-icon {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 58px;
+	height: 58px;
+	flex: none;
+	border-radius: 18px;
+	color: #ffffff;
+	background-color: var(--as-orange);
+	background-image: linear-gradient(145deg, var(--as-orange-2), var(--as-orange) 55%, #c2410c);
+	box-shadow:
+		0 14px 30px rgba(255, 87, 34, 0.32),
+		inset 0 1px 0 rgba(255, 255, 255, 0.5),
+		inset 0 -8px 14px rgba(0, 0, 0, 0.22);
+	transform-style: preserve-3d;
+	transform: rotateX(8deg) rotateY(-10deg);
+	animation: as-sport-bob 5s ease-in-out infinite;
+	will-change: transform;
+}
+
+.as-sport-icon .as-icon {
+	width: 1.7em;
+	height: 1.7em;
+	color: #ffffff;
+	filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.28));
+}
+
+.as-sport-icon--cyan {
+	background-color: var(--as-cyan);
+	background-image: linear-gradient(145deg, #38bdf8, var(--as-cyan) 55%, #0369a1);
+	box-shadow: 0 14px 30px rgba(14, 165, 233, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.5), inset 0 -8px 14px rgba(0, 0, 0, 0.22);
+	animation-delay: -1.4s;
+}
+
+.as-sport-icon--lime {
+	background-color: var(--as-lime);
+	background-image: linear-gradient(145deg, #a3e635, var(--as-lime) 55%, #4d7c0f);
+	box-shadow: 0 14px 30px rgba(132, 204, 22, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.5), inset 0 -8px 14px rgba(0, 0, 0, 0.22);
+	animation-delay: -2.8s;
+}
+
+.as-sport-icon--slate {
+	background-color: var(--as-slate);
+	background-image: linear-gradient(145deg, #334155, var(--as-slate) 58%, #0b1220);
+	box-shadow: 0 14px 30px rgba(15, 23, 42, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 -8px 14px rgba(0, 0, 0, 0.3);
+	animation-delay: -3.6s;
+}
+
+@keyframes as-sport-bob {
+	0%, 100% { transform: rotateX(8deg) rotateY(-10deg) translate3d(0, 0, 0); }
+	50%      { transform: rotateX(-4deg) rotateY(12deg) translate3d(0, -7px, 8px); }
+}
+
+/* ---------- Hero içine eklenen 3D spor şekilleri ---------- */
+.as-scene-3d::before,
+.as-scene-3d::after {
+	content: '';
+	position: absolute;
+	border-radius: 50%;
+	pointer-events: none;
+}
+
+.as-scene-3d::before {
+	width: 56px;
+	height: 56px;
+	left: 8%;
+	top: 16%;
+	background-color: rgba(255, 138, 61, 0.5);
+	-webkit-mask: center / contain no-repeat url("../img/icon-basketball.svg");
+	mask: center / contain no-repeat url("../img/icon-basketball.svg");
+	filter: drop-shadow(0 10px 18px rgba(255, 87, 34, 0.45));
+	animation: as-float 5s ease-in-out infinite;
+}
+
+.as-scene-3d::after {
+	width: 44px;
+	height: 44px;
+	right: 10%;
+	top: 24%;
+	background-color: rgba(56, 189, 248, 0.55);
+	-webkit-mask: center / contain no-repeat url("../img/icon-volleyball.svg");
+	mask: center / contain no-repeat url("../img/icon-volleyball.svg");
+	filter: drop-shadow(0 10px 18px rgba(14, 165, 233, 0.4));
+	animation: as-float 6.5s ease-in-out infinite reverse;
+}
+
+@media (max-width: 782px) {
+	.as-scene-3d::before { left: 4%; top: 10%; width: 40px; height: 40px; }
+	.as-scene-3d::after { right: 4%; top: 16%; width: 30px; height: 30px; }
+}
+
+/* ---------- Gece modu uyumu ---------- */
+html.a11y-dark .as-glass {
+	background-color: rgba(20, 30, 46, 0.72);
+	background-image: none;
+	border-color: rgba(255, 255, 255, 0.12);
+	color: #e8ecf2;
+}
+
+html.a11y-dark .as-trainer-card,
+html.a11y-dark .as-page-flip-face--back {
+	background-color: #141e30;
+	background-image: none;
+	border-color: rgba(255, 255, 255, 0.12);
+	color: #e8ecf2;
+}
+
+html.a11y-dark .as-trainer-summary {
+	color: #b9c4d4;
+}
+
+html.a11y-dark .as-trainer-tag {
+	background: rgba(56, 189, 248, 0.18);
+	color: #7dd3fc;
+}
+
+/* ---------- Mobil ---------- */
+@media (max-width: 782px) {
+	.as-scene-3d { min-height: 300px; }
+	.as-cube { width: 160px; height: 160px; }
+	.as-cube-face { width: 160px; height: 160px; }
+	.as-cube-face--front  { transform: translateZ(80px); }
+	.as-cube-face--back   { transform: rotateY(180deg) translateZ(80px); }
+	.as-cube-face--right  { transform: rotateY(90deg) translateZ(80px); }
+	.as-cube-face--left   { transform: rotateY(-90deg) translateZ(80px); }
+	.as-cube-face--top    { transform: rotateX(90deg) translateZ(80px); }
+	.as-cube-face--bottom { transform: rotateX(-90deg) translateZ(80px); }
+	.as-carousel-3d { height: 280px; }
+	.as-carousel-3d-item { width: 200px; height: 240px; margin: -120px 0 0 -100px; }
+	.as-inner-hero { grid-template-columns: 1fr; }
+	.as-page-cta { flex-direction: column; align-items: flex-start; }
+}

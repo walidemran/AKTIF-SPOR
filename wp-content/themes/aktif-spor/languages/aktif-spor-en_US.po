@@ -1,0 +1,124 @@
+# AKTİF SPOR Theme translation.
+# Bu dosya otomatik üretilmiştir; elle düzenlemek için .po kullanın.
+msgid ""
+msgstr ""
+"Project-Id-Version: AKTİF SPOR Theme\n"
+"POT-Creation-Date: 2026-11-14 00:00+0300\n"
+"PO-Revision-Date: 2026-11-14 00:00+0300\n"
+"Last-Translator: AKTİF SPOR\n"
+"Language-Team: English\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_US\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: aktif-spor\n"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:22
+msgid "Ana Menü"
+msgstr "Main Menu"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:23
+msgid "Alt Menü"
+msgstr "Footer Menu"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:190 wordpress/wp-content/themes/aktif-spor/functions.php:191
+msgid "Erişilebilirlik menüsü"
+msgstr "Accessibility menu"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:191
+msgid "Erişilebilirlik menüsünü aç veya kapat"
+msgstr "Open or close the accessibility menu"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:197
+msgid "Erişilebilirlik"
+msgstr "Accessibility"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:198
+msgid "Menüyü kapat"
+msgstr "Close menu"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:202
+msgid "Gece Modu"
+msgstr "Night Mode"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:203
+msgid "Gece Moduna Geç"
+msgstr "Switch to Night Mode"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:207
+msgid "Yazı Boyutu"
+msgstr "Text Size"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:208
+msgid "Yazı boyutu"
+msgstr "Text size"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:209
+msgid "Yazıyı küçült"
+msgstr "Decrease text size"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:211
+msgid "Yazıyı büyült"
+msgstr "Increase text size"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:216
+msgid "Metni Sesli Oku"
+msgstr "Read Text Aloud"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:218
+msgid "Seçili Metni Oku"
+msgstr "Read Selected Text"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:219
+msgid "Durdur"
+msgstr "Stop"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:221
+msgid "Önce fareyle ya da klavyeyle (Shift + Oklar) metin seçin, ardından \"Seçili Metni Oku\" düğmesine basın. Escape tuşu okumayı durdurur."
+msgstr "First select text with the mouse or keyboard (Shift + Arrows), then press \"Read Selected Text\". The Escape key stops reading."
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:225
+msgid "Yüksek Kontrast"
+msgstr "High Contrast"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:226 wordpress/wp-content/themes/aktif-spor/functions.php:231 wordpress/wp-content/themes/aktif-spor/functions.php:236 wordpress/wp-content/themes/aktif-spor/functions.php:241 wordpress/wp-content/themes/aktif-spor/functions.php:246
+msgid "Aç"
+msgstr "On"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:230
+msgid "Monokrom"
+msgstr "Monochrome"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:235
+msgid "Büyük İmleç"
+msgstr "Large Cursor"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:240
+msgid "Üzerine Gelince Oku"
+msgstr "Read on Hover"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:245
+msgid "Büyüteç"
+msgstr "Magnifier"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:250
+msgid "Ayarlar"
+msgstr "Settings"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:251
+msgid "Sıfırla"
+msgstr "Reset"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:295
+msgid "Dil secimi"
+msgstr "Language selection"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:416
+msgid "%d okunmamış bildirim"
+msgstr "%d unread notifications"
+
+#: wordpress/wp-content/themes/aktif-spor/functions.php:444
+msgid "Spor Kompleksi"
+msgstr "Sports Complex"
+

@@ -1,0 +1,657 @@
+/* =========================================================
+   AKTİF SPOR — Modern Member Portal
+   High-contrast athletic dashboard (TR / EN / AR)
+   ========================================================= */
+
+.as-uyelik-alani {
+	max-width: 1280px;
+	margin-inline: auto;
+	color: var(--as-slate, #0f172a);
+}
+
+/* ---------- Top summary bar ---------- */
+.as-dash-stats {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 1rem;
+	margin-bottom: 1.5rem;
+}
+
+.as-dash-stat {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	min-width: 0;
+	padding: 1.15rem 1.25rem;
+	border-radius: 18px;
+	color: #ffffff;
+	overflow: hidden;
+	box-shadow: 0 12px 28px rgba(15, 23, 42, 0.22);
+}
+
+.as-dash-stat::before {
+	content: '';
+	position: absolute;
+	inset: 0 0 auto;
+	height: 4px;
+	background: linear-gradient(90deg, var(--as-orange, #ff5722), var(--as-cyan, #0ea5e9));
+}
+
+.as-dash-stat--users {
+	background: linear-gradient(145deg, #132039, #1d3355);
+}
+.as-dash-stat--shield {
+	background: linear-gradient(145deg, #13382e, #1e5b49);
+}
+.as-dash-stat--credit-card {
+	background: linear-gradient(145deg, #7a2e12, #b3461a);
+}
+.as-dash-stat--calendar {
+	background: linear-gradient(145deg, #123a55, #16688f);
+}
+
+.as-dash-stat-icon {
+	position: absolute;
+	top: 1rem;
+	right: 1rem;
+	width: 1.7rem;
+	height: 1.7rem;
+	font-size: 1.35rem;
+	opacity: 0.75;
+}
+
+.as-dash-stat-label {
+	font-size: 0.72rem;
+	font-weight: 800;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: rgba(255, 255, 255, 0.82);
+}
+
+.as-dash-stat-value {
+	font-size: clamp(1.4rem, 2.2vw, 2rem);
+	line-height: 1.1;
+	font-weight: 800;
+	color: #ffffff;
+	word-break: break-word;
+}
+
+/* ---------- Two-column dashboard grid ---------- */
+.as-dash-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.6fr) minmax(290px, 1fr);
+	gap: 1.25rem;
+	align-items: start;
+}
+
+.as-dash-main,
+.as-dash-side {
+	display: flex;
+	flex-direction: column;
+	gap: 1.25rem;
+	min-width: 0;
+}
+
+/* ---------- Cards ---------- */
+.as-uyelik-form {
+	margin: 0;
+	padding: 1.5rem;
+	background: linear-gradient(150deg, rgba(255, 255, 255, 0.97), rgba(241, 245, 249, 0.94));
+	border: 1px solid rgba(15, 23, 42, 0.08);
+	border-radius: 18px;
+	box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+}
+
+.as-form-baslik {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	margin: 0 0 1.1rem;
+	font-size: 1.25rem;
+	font-weight: 800;
+	color: #0f172a;
+}
+
+.as-form-baslik::before {
+	content: '';
+	width: 5px;
+	height: 1.1em;
+	border-radius: 999px;
+	background: linear-gradient(180deg, var(--as-orange, #ff5722), var(--as-cyan, #0ea5e9));
+}
+
+.as-form-alt-baslik {
+	margin: 1.5rem 0 0.9rem;
+	padding-top: 1.2rem;
+	border-top: 1px solid rgba(15, 23, 42, 0.1);
+	font-size: 1.05rem;
+	font-weight: 800;
+	color: #0f172a;
+}
+
+/* ---------- Profile key/value card ---------- */
+.as-profil-liste {
+	margin: 0;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.5rem 1.25rem;
+}
+
+.as-profil-satir {
+	display: flex;
+	flex-direction: column;
+	gap: 0.15rem;
+	padding: 0.6rem 0.75rem;
+	border: 1px solid rgba(15, 23, 42, 0.07);
+	border-radius: 12px;
+	background: rgba(255, 255, 255, 0.72);
+}
+
+.as-profil-satir dt {
+	font-size: 0.72rem;
+	font-weight: 800;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #64748b;
+}
+
+.as-profil-satir dd {
+	margin: 0;
+	font-size: 0.98rem;
+	font-weight: 700;
+	color: #0f172a;
+	overflow-wrap: anywhere;
+}
+
+/* ---------- Forms ---------- */
+.as-form-satir {
+	margin: 0 0 1rem;
+}
+
+.as-form-satir label {
+	display: block;
+	margin-bottom: 0.35rem;
+	font-size: 0.85rem;
+	font-weight: 700;
+	color: #334155;
+}
+
+.as-form-satir input,
+.as-form-satir select,
+.as-form-satir textarea {
+	width: 100%;
+	max-width: none;
+	padding: 0.72rem 0.9rem;
+	border: 1.5px solid rgba(15, 23, 42, 0.18);
+	border-radius: 12px;
+	background: #ffffff;
+	color: #0f172a;
+	font: inherit;
+	font-size: 0.95rem;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.as-form-satir input:focus,
+.as-form-satir select:focus,
+.as-form-satir textarea:focus {
+	outline: none;
+	border-color: var(--as-orange, #ff5722);
+	box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.18);
+}
+
+.as-dugme {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.4rem;
+	padding: 0.7rem 1.4rem;
+	border: 0;
+	border-radius: 999px;
+	cursor: pointer;
+	font-weight: 800;
+	font-size: 0.92rem;
+}
+
+.as-dugme-birincil {
+	color: #ffffff;
+	background: linear-gradient(120deg, var(--as-orange, #ff5722), var(--as-cyan, #0ea5e9));
+	box-shadow: 0 10px 22px rgba(249, 115, 22, 0.3);
+	transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.as-dugme-birincil:hover {
+	filter: brightness(1.08);
+	transform: translateY(-1px);
+}
+
+.as-mesaj {
+	padding: 0.8rem 1rem;
+	border-radius: 12px;
+	margin: 0 0 1rem;
+	font-weight: 600;
+}
+
+.as-mesaj-basari {
+	background: #dcfce7;
+	color: #14532d;
+}
+.as-mesaj-hata {
+	background: #fee2e2;
+	color: #7f1d1d;
+}
+
+.as-bilgi {
+	color: #475569;
+}
+.as-zorunlu {
+	color: #dc2626;
+}
+
+/* ---------- Notifications as alert cards ---------- */
+.as-bildirimler .as-form-baslik {
+	margin-bottom: 0.8rem;
+}
+
+.as-bildirim-tumunu-okundu {
+	margin-bottom: 0.9rem;
+}
+
+.as-bildirim-listesi {
+	display: flex;
+	flex-direction: column;
+	gap: 0.7rem;
+}
+
+.as-bildirim {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 0.35rem 0.7rem;
+	align-items: start;
+	padding: 0.85rem 0.95rem;
+	border: 1px solid rgba(15, 23, 42, 0.08);
+	border-left: 4px solid #94a3b8;
+	border-radius: 14px;
+	background: rgba(255, 255, 255, 0.85);
+}
+
+.as-bildirim-okunmamis {
+	border-left-color: #f97316;
+	background: #fff7ed;
+	box-shadow: 0 8px 18px rgba(249, 115, 22, 0.14);
+}
+
+.as-bildirim-durum {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 4.6rem;
+	padding: 0.2rem 0.5rem;
+	border-radius: 999px;
+	font-size: 0.7rem;
+	font-weight: 800;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: #ffffff;
+	background: #64748b;
+}
+
+.as-bildirim-okunmamis .as-bildirim-durum {
+	background: #ea580c;
+}
+
+.as-bildirim-tarih {
+	grid-column: 2;
+	font-size: 0.75rem;
+	font-weight: 700;
+	color: #64748b;
+}
+
+.as-bildirim-mesaj {
+	grid-column: 2;
+	font-size: 0.92rem;
+	line-height: 1.5;
+	color: #0f172a;
+}
+
+.as-bildirim .as-bildirim-okundu {
+	grid-column: 2;
+}
+
+.as-bildirim button.button,
+.as-bildirim-tumunu-okundu button.button {
+	border: 0;
+	border-radius: 999px;
+	padding: 0.4rem 0.85rem;
+	background: linear-gradient(120deg, var(--as-orange, #ff5722), var(--as-cyan, #0ea5e9));
+	color: #ffffff;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+/* ---------- Tables ---------- */
+.as-tablo {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	margin: 0;
+	overflow: hidden;
+	border-radius: 12px;
+	border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.as-tablo-baslik {
+	padding: 0.5rem 0;
+	font-weight: 800;
+	color: #334155;
+}
+
+.as-tablo th {
+	background: rgba(15, 23, 42, 0.04);
+	color: #334155;
+	font-size: 0.78rem;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.as-tablo th,
+.as-tablo td {
+	padding: 0.65rem 0.75rem;
+	border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+	text-align: start;
+	font-size: 0.88rem;
+}
+
+.as-kredi-bakiye {
+	margin: 0 0 1rem;
+	font-size: 1.05rem;
+	color: #334155;
+}
+.as-kredi-bakiye strong {
+	color: #0f172a;
+	font-size: 1.3rem;
+}
+.as-kredi-arti { color: #15803d; font-weight: 700; }
+.as-kredi-eksi { color: #b91c1c; font-weight: 700; }
+
+/* ---------- Focus rings (keyboard accessibility) ---------- */
+.as-uyelik-form button:focus-visible,
+.as-uyelik-form input:focus-visible,
+.as-uyelik-form select:focus-visible,
+.as-uyelik-form textarea:focus-visible,
+.as-bildirimler button:focus-visible,
+.as-cikis a:focus-visible {
+	outline: 3px solid #38bdf8;
+	outline-offset: 2px;
+}
+
+.as-form-hata {
+	border-color: #dc2626 !important;
+	border-width: 2px !important;
+}
+
+.as-cikis {
+	margin: 1.35rem 0 0;
+	text-align: center;
+}
+.as-cikis-baglantisi {
+	display: inline-flex;
+	align-items: center;
+	padding: 0.55rem 1.1rem;
+	border: 1px solid rgba(15, 23, 42, 0.15);
+	border-radius: 999px;
+	color: #475569;
+	text-decoration: none;
+	font-weight: 700;
+}
+
+/* ---------- RTL ---------- */
+:where([dir="rtl"]) .as-dash-stat-icon {
+	right: auto;
+	left: 1rem;
+}
+:where([dir="rtl"]) .as-bildirim {
+	border-left: 0;
+	border-right: 4px solid #94a3b8;
+}
+:where([dir="rtl"]) .as-bildirim-okunmamis {
+	border-right-color: #f97316;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+	.as-dash-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.as-dash-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+	.as-dash-stats { grid-template-columns: 1fr; }
+	.as-profil-liste { grid-template-columns: 1fr; }
+	.as-uyelik-form { padding: 1.1rem; }
+}
+
+/* =========================================================
+   Booking actions (edit / cancel) + reschedule modal
+   ========================================================= */
+.asba-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.3rem;
+	padding: 0.4rem 0.75rem;
+	margin: 0 0.3rem 0.3rem 0;
+	border: 1px solid transparent;
+	border-radius: 999px;
+	font-size: 0.78rem;
+	font-weight: 800;
+	line-height: 1.1;
+	white-space: nowrap;
+	cursor: pointer;
+	transition: filter 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.asba-btn-edit {
+	color: #ffffff;
+	background: linear-gradient(120deg, #f97316, #ea580c);
+	box-shadow: 0 6px 14px rgba(249, 115, 22, 0.28);
+}
+
+.asba-btn-cancel {
+	color: #b91c1c;
+	background: #fff1f2;
+	border-color: rgba(185, 28, 28, 0.28);
+}
+
+.asba-btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
+.asba-btn:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; }
+
+.asba-no-action { color: #94a3b8; }
+.asba-status-cancelled { color: #b91c1c !important; font-weight: 800; }
+.asba-row-cancelled { opacity: 0.72; }
+
+.asba-modal[hidden],
+.asba-toast[hidden] { display: none !important; }
+
+.asba-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	display: grid;
+	place-items: center;
+	padding: 1rem;
+}
+
+.asba-modal-backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgba(8, 15, 30, 0.72);
+	backdrop-filter: blur(6px);
+}
+
+.asba-modal-card {
+	position: relative;
+	width: min(100%, 520px);
+	max-height: 90vh;
+	overflow: auto;
+	padding: 1.6rem;
+	border-radius: 20px;
+	background: linear-gradient(150deg, #ffffff, #f1f5f9);
+	box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+	border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.asba-modal-close {
+	position: absolute;
+	top: 0.8rem;
+	right: 0.9rem;
+	width: 2rem;
+	height: 2rem;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(15, 23, 42, 0.08);
+	color: #0f172a;
+	font-size: 1.4rem;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.asba-modal-card h3 {
+	margin: 0 0 0.5rem;
+	font-size: 1.25rem;
+	font-weight: 800;
+	color: #0f172a;
+}
+
+.asba-current {
+	margin: 0 0 1rem;
+	padding: 0.65rem 0.8rem;
+	border-radius: 10px;
+	background: rgba(14, 165, 233, 0.1);
+	color: #0f172a;
+	font-size: 0.88rem;
+	font-weight: 600;
+}
+
+.asba-field,
+.asba-slots-wrap { display: block; margin-bottom: 1rem; }
+
+.asba-field > span,
+.asba-field-label {
+	display: block;
+	margin-bottom: 0.4rem;
+	font-size: 0.82rem;
+	font-weight: 800;
+	color: #334155;
+}
+
+.asba-field input[type="date"] {
+	width: 100%;
+	padding: 0.7rem 0.85rem;
+	border: 1.5px solid rgba(15, 23, 42, 0.18);
+	border-radius: 12px;
+	font: inherit;
+	background: #ffffff;
+	color: #0f172a;
+}
+
+.asba-field input[type="date"]:focus {
+	outline: none;
+	border-color: #f97316;
+	box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.18);
+}
+
+.asba-slots {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+	gap: 0.45rem;
+	min-height: 2.5rem;
+}
+
+.asba-slot {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.3rem;
+	padding: 0.5rem 0.4rem;
+	border: 1.5px solid rgba(15, 23, 42, 0.14);
+	border-radius: 10px;
+	background: #ffffff;
+	font-size: 0.85rem;
+	font-weight: 700;
+	color: #0f172a;
+	cursor: pointer;
+}
+
+.asba-slot:has(input:checked) {
+	border-color: #f97316;
+	background: #fff7ed;
+	box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.16);
+}
+
+.asba-loading,
+.asba-empty {
+	grid-column: 1 / -1;
+	padding: 0.5rem;
+	color: #64748b;
+	font-size: 0.85rem;
+}
+
+.asba-msg { min-height: 1.2rem; margin: 0 0 0.6rem; color: #b91c1c; font-size: 0.85rem; font-weight: 600; }
+
+.asba-modal-actions { display: flex; justify-content: flex-end; gap: 0.5rem; flex-wrap: wrap; }
+
+.asba-btn-primary {
+	color: #ffffff;
+	background: linear-gradient(120deg, #ff5722, #0ea5e9);
+	box-shadow: 0 10px 22px rgba(249, 115, 22, 0.3);
+}
+
+.asba-btn-ghost {
+	color: #334155;
+	background: #ffffff;
+	border-color: rgba(15, 23, 42, 0.18);
+}
+
+.asba-toast {
+	position: fixed;
+	bottom: 1.5rem;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 100001;
+	max-width: min(92vw, 520px);
+	padding: 0.85rem 1.2rem;
+	border-radius: 12px;
+	color: #ffffff;
+	font-weight: 700;
+	box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.asba-toast-ok { background: linear-gradient(120deg, #15803d, #0f766e); }
+.asba-toast-err { background: linear-gradient(120deg, #b91c1c, #9f1239); }
+body.asba-open { overflow: hidden; }
+
+:where([dir="rtl"]) .asba-modal-close { right: auto; left: 0.9rem; }
+:where([dir="rtl"]) .asba-modal-actions { justify-content: flex-start; }
+
+@media (max-width: 600px) {
+	.asba-modal-card { padding: 1.1rem; }
+	.asba-slots { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
+}
+
+/* Sizing guard: controls never break out of padded membership cards. */
+.as-uyelik-form,
+.as-uyelik-form *,
+.as-dash,
+.as-dash * {
+	box-sizing: border-box !important;
+	max-width: 100% !important;
+}
+.as-uyelik-form input,
+.as-uyelik-form select,
+.as-uyelik-form textarea,
+.as-dash input,
+.as-dash select,
+.as-dash textarea { max-width: 100% !important; }
+.as-uyelik-form textarea,
+.as-dash textarea { resize: vertical !important; }
+.as-uyelik-form { padding: 24px !important; }
+@media (max-width: 782px) { .as-uyelik-form { padding: 16px !important; } }

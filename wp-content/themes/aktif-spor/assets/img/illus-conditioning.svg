@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Grup kondisyon antrenmanı illüstrasyonu">
+  <defs>
+    <radialGradient id="cdBg" cx="50%" cy="30%" r="90%"><stop offset="0" stop-color="#1E3A6E"/><stop offset="0.6" stop-color="#14315C"/><stop offset="1" stop-color="#080F1C"/></radialGradient>
+    <radialGradient id="cdSpot" cx="50%" cy="15%" r="50%"><stop offset="0" stop-color="#FF7A18" stop-opacity="0.4"/><stop offset="1" stop-color="#FF7A18" stop-opacity="0"/></radialGradient>
+    <filter id="sh"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope="0.4"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="bodyA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A52"/><stop offset="1" stop-color="#C2410C"/></linearGradient>
+    <linearGradient id="bodyB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FC2F5"/><stop offset="1" stop-color="#3A6FB5"/></linearGradient>
+    <linearGradient id="bodyC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AA7B8"/><stop offset="1" stop-color="#5B6B80"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2740"/><stop offset="1" stop-color="#0A101E"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="28" fill="url(#cdBg)"/>
+  <rect width="1200" height="800" rx="28" fill="url(#cdSpot)"/>
+  <rect x="0" y="620" width="1200" height="180" fill="url(#floor)"/>
+  <g stroke="#F4F6F9" stroke-opacity="0.14" stroke-width="3" fill="none">
+    <ellipse cx="600" cy="560" rx="430" ry="130"/>
+    <ellipse cx="600" cy="560" rx="250" ry="76"/>
+  </g>
+  <!-- athlete left -->
+  <g filter="url(#sh)">
+    <ellipse cx="380" cy="555" rx="40" ry="10" fill="#000" opacity="0.35"/>
+    <circle cx="380" cy="330" r="30" fill="url(#bodyA)"/>
+    <path d="M342 374h76l20 130-38 10-20-90-20 90-38-10z" fill="url(#bodyA)"/>
+    <path d="M360 504l-32 140 42 12 22-104 22 104 42-12-32-140z" fill="url(#bodyA)"/>
+  </g>
+  <circle cx="380" cy="320" r="6" fill="#FFE8D6" opacity="0.7"/>
+  <!-- athlete center -->
+  <g filter="url(#sh)">
+    <ellipse cx="600" cy="545" rx="36" ry="9" fill="#000" opacity="0.35"/>
+    <circle cx="600" cy="300" r="28" fill="url(#bodyC)"/>
+    <path d="M566 340h68l18 112-34 10-18-80-18 80-34-10z" fill="url(#bodyC)"/>
+    <path d="M582 452l-28 120 38 10 20-92 20 92 38-10-28-120z" fill="url(#bodyC)"/>
+  </g>
+  <!-- athlete right -->
+  <g filter="url(#sh)">
+    <ellipse cx="820" cy="555" rx="40" ry="10" fill="#000" opacity="0.35"/>
+    <circle cx="820" cy="330" r="30" fill="url(#bodyB)"/>
+    <path d="M782 374h76l20 130-38 10-20-90-20 90-38-10z" fill="url(#bodyB)"/>
+    <path d="M800 504l-32 140 42 12 22-104 22 104 42-12-32-140z" fill="url(#bodyB)"/>
+  </g>
+  <circle cx="820" cy="320" r="6" fill="#FFE8D6" opacity="0.7"/>
+  <!-- medicine balls / kettlebells -->
+  <g filter="url(#sh)">
+    <circle cx="470" cy="470" r="26" fill="#FF7A18"/>
+    <circle cx="600" cy="460" r="22" fill="#FF7A18"/>
+    <circle cx="730" cy="470" r="26" fill="#FF7A18"/>
+  </g>
+  <g stroke="#0E1B2C" stroke-width="4" fill="none"><path d="M470 444v-14M600 438v-12M730 444v-14"/></g>
+  <!-- jump ropes / lines -->
+  <g stroke="#FF7A18" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M420 250h360"/>
+    <path d="M470 250v-40M730 250v-40"/>
+    <path d="M420 250l-40-40M780 250l40-40"/>
+  </g>
+  <g fill="#FF7A18">
+    <circle cx="600" cy="210" r="18"/>
+    <circle cx="380" cy="210" r="14"/>
+    <circle cx="820" cy="210" r="14"/>
+  </g>
+  <g stroke="#FF7A18" stroke-opacity="0.12" stroke-width="2"><path d="M600 0l0 560"/></g>
+</svg>

@@ -1,0 +1,976 @@
+/* =========================================================
+   AKTİF SPOR — Responsive overhaul (tablet 768-1024 / mobile <768)
+   Loaded last so it wins over the legacy cascade. LTR + RTL aware.
+   ========================================================= */
+
+/* ---------- 0. Global overflow guard ---------- */
+html,
+body {
+	overflow-x: hidden !important;
+	max-width: 100% !important;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+.as-responsive-fix,
+.as-mobile-drawer,
+.as-mobile-backdrop {
+	box-sizing: border-box;
+}
+
+/* ---------- 1. Hamburger + drawer (below 1024px) ---------- */
+.as-hamburger {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	padding: 0;
+	border: 2px solid rgba(255, 255, 255, 0.35);
+	border-radius: 12px;
+	background: rgba(255, 255, 255, 0.08);
+	color: #ffffff;
+	font-size: 1.35rem;
+	line-height: 1;
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+}
+
+.as-hamburger:hover,
+.as-hamburger:focus-visible {
+	background: rgba(249, 115, 22, 0.28);
+	border-color: #f97316;
+	outline: 2px solid #38bdf8;
+	outline-offset: 2px;
+}
+
+.as-mobile-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 999997;
+	background: rgba(4, 9, 20, 0.62);
+	backdrop-filter: blur(3px);
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.as-mobile-backdrop.is-open {
+	opacity: 1;
+	visibility: visible;
+}
+
+.as-mobile-drawer {
+	position: fixed;
+	inset: 0 0 0 auto;
+	z-index: 999998;
+	display: flex;
+	flex-direction: column;
+	width: min(360px, 88vw);
+	height: 100vh;
+	height: 100dvh;
+	padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom));
+	background: linear-gradient(165deg, #101c33, #0a1220);
+	border-inline-start: 1px solid rgba(255, 255, 255, 0.14);
+	box-shadow: -18px 0 50px rgba(0, 0, 0, 0.5);
+	color: #ffffff;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+	transform: translateX(102%);
+	transition: transform 0.25s ease;
+}
+
+.as-mobile-drawer.is-open {
+	transform: translateX(0);
+}
+
+html[dir="rtl"] .as-mobile-drawer {
+	inset: 0 auto 0 0;
+	border-inline-start: 0;
+	border-inline-end: 1px solid rgba(255, 255, 255, 0.14);
+	transform: translateX(-102%);
+}
+
+html[dir="rtl"] .as-mobile-drawer.is-open {
+	transform: translateX(0);
+}
+
+.as-mobile-drawer-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	padding-bottom: 0.9rem;
+	margin-bottom: 0.6rem;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.as-mobile-drawer-title {
+	font-size: 1.05rem;
+	font-weight: 800;
+	letter-spacing: 0.02em;
+}
+
+.as-mobile-drawer-close {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	flex: 0 0 auto;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	border-radius: 10px;
+	background: rgba(255, 255, 255, 0.06);
+	color: #ffffff;
+	font-size: 1.5rem;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.as-mobile-nav {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.as-mobile-nav > li {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.as-mobile-nav a,
+.as-mobile-nav > li > .as-mobile-link {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+	padding: 0.75rem 0.85rem;
+	border-radius: 10px;
+	color: #ffffff;
+	text-decoration: none;
+	text-decoration-line: none;
+	font-size: 0.96rem;
+	font-weight: 700;
+}
+
+.as-mobile-nav a:hover,
+.as-mobile-nav a:focus-visible,
+.as-mobile-nav .current-menu-item > a {
+	background: linear-gradient(120deg, #f97316, #ea580c);
+	color: #ffffff !important;
+}
+
+.as-mobile-row {
+	display: flex;
+	align-items: center;
+	gap: 0.25rem;
+}
+
+.as-mobile-row > a {
+	flex: 1 1 auto;
+}
+
+.as-mobile-subtoggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 38px;
+	height: 38px;
+	flex: 0 0 auto;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	border-radius: 10px;
+	background: rgba(255, 255, 255, 0.06);
+	color: #ffffff;
+	font-size: 1rem;
+	line-height: 1;
+	cursor: pointer;
+	transition: transform 0.18s ease;
+}
+
+.as-mobile-item.is-open > .as-mobile-row > .as-mobile-subtoggle {
+	transform: rotate(180deg);
+	background: rgba(249, 115, 22, 0.35);
+}
+
+.as-mobile-drawer .sub-menu,
+.as-mobile-drawer .as-nav-dropdown {
+	display: none !important;
+	position: static !important;
+	flex-direction: column;
+	gap: 0.15rem;
+	margin: 0.2rem 0 0.35rem 0.5rem;
+	padding: 0.35rem;
+	list-style: none;
+	background: rgba(255, 255, 255, 0.05);
+	border: 0;
+	border-radius: 10px;
+	box-shadow: none;
+	opacity: 1;
+	visibility: visible;
+	transform: none;
+}
+
+html[dir="rtl"] .as-mobile-drawer .sub-menu,
+html[dir="rtl"] .as-mobile-drawer .as-nav-dropdown {
+	margin-inline: 0.5rem 0;
+}
+
+.as-mobile-item.is-open > .sub-menu,
+.as-mobile-item.is-open > .as-nav-dropdown {
+	display: flex !important;
+}
+
+.as-mobile-drawer .sub-menu a,
+.as-mobile-drawer .as-nav-dropdown a {
+	display: block;
+	width: 100%;
+	padding: 0.55rem 0.7rem;
+	border-radius: 8px;
+	color: rgba(255, 255, 255, 0.92) !important;
+	background: transparent !important;
+	font-size: 0.86rem;
+	font-weight: 600;
+	text-decoration: none !important;
+}
+
+.as-mobile-drawer .sub-menu a:hover,
+.as-mobile-drawer .sub-menu a:focus-visible {
+	background: rgba(255, 255, 255, 0.12) !important;
+	color: #ffffff !important;
+}
+
+.as-mobile-drawer-bottom {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	margin-top: auto;
+	padding-top: 1.1rem;
+	border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.as-mobile-drawer-bottom .as-lang-switcher {
+	width: 100%;
+}
+
+.as-mobile-drawer-bottom .as-lang-switcher ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+}
+
+.as-mobile-drawer-bottom .as-lang-switcher a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: auto;
+	padding: 0.5rem 0.75rem;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.07);
+	color: #ffffff;
+	font-size: 0.82rem;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.as-mobile-account {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.4rem;
+	width: 100%;
+	padding: 0.7rem 1rem;
+	border: 0;
+	border-radius: 999px;
+	background: linear-gradient(120deg, #ff5722, #0ea5e9);
+	color: #ffffff;
+	font-size: 0.9rem;
+	font-weight: 800;
+	text-decoration: none;
+}
+
+body.as-mobile-drawer-open {
+	overflow: hidden !important;
+}
+
+@media (max-width: 1024px) {
+	body header.site-header {
+		grid-template-columns: minmax(0, 1fr) auto !important;
+		column-gap: 0.5rem !important;
+	}
+
+	body header.site-header .as-nav,
+	body header.site-header .as-header-actions {
+		display: none !important;
+	}
+
+	.as-hamburger {
+		display: inline-flex;
+		grid-column: 2;
+		justify-self: end;
+	}
+}
+
+/* ---------- 2. Hero + 3D (stack below 992px) ---------- */
+@media (max-width: 992px) {
+	.as-hero-inner {
+		grid-template-columns: minmax(0, 1fr) !important;
+		gap: 1.25rem !important;
+	}
+
+	.as-hero-copy {
+		max-width: 100%;
+	}
+
+	.as-hero-title {
+		font-size: clamp(1.7rem, 6.4vw, 2.6rem) !important;
+		line-height: 1.12 !important;
+		overflow-wrap: break-word;
+	}
+
+	.as-hero-lead {
+		font-size: clamp(0.94rem, 3.4vw, 1.05rem) !important;
+		max-width: 100% !important;
+	}
+
+	.as-hero-art {
+		width: 100%;
+		min-width: 0;
+	}
+
+	.as-scene-3d {
+		min-height: 300px !important;
+		max-height: 340px;
+	}
+
+	.as-cube,
+	.as-cube-face {
+		width: 150px !important;
+		height: 150px !important;
+	}
+
+	.as-cube-face--front  { transform: translateZ(75px) !important; }
+	.as-cube-face--back   { transform: rotateY(180deg) translateZ(75px) !important; }
+	.as-cube-face--right  { transform: rotateY(90deg) translateZ(75px) !important; }
+	.as-cube-face--left   { transform: rotateY(-90deg) translateZ(75px) !important; }
+	.as-cube-face--top    { transform: rotateX(90deg) translateZ(75px) !important; }
+	.as-cube-face--bottom { transform: rotateX(-90deg) translateZ(75px) !important; }
+
+	.as-rotator,
+	.as-carousel-3d,
+	.as-video-player,
+	#as-hall-viewer canvas,
+	.as-hall-viewer canvas,
+	canvas {
+		max-width: 100% !important;
+	}
+
+	.as-carousel-3d {
+		height: 280px !important;
+	}
+
+	.as-hero-actions {
+		gap: 12px !important;
+	}
+}
+
+@media (max-width: 480px) {
+	.as-hero {
+		padding-inline: 1rem !important;
+		border-radius: 18px;
+	}
+
+	.as-hero-actions {
+		flex-direction: column !important;
+		align-items: stretch !important;
+	}
+
+	.as-hero-actions .as-btn {
+		width: 100% !important;
+		justify-content: center;
+	}
+
+	.as-scene-3d {
+		min-height: 280px !important;
+	}
+
+	.as-rotator-nav,
+	.as-carousel-3d-nav {
+		min-width: 40px;
+		min-height: 40px;
+	}
+}
+
+/* ---------- 3. Responsive grids ---------- */
+@media (min-width: 768px) and (max-width: 1024px) {
+	.as-page-cards,
+	.as-page-paketler,
+	.as-page-hızlı-liste,
+	.as-features,
+	.as-branches,
+	.as-stats,
+	.as-amenities,
+	.as-testimonials,
+	.as-strip,
+	.as-steps,
+	.as-gallery {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+	}
+}
+
+@media (max-width: 767px) {
+	.as-page-cards,
+	.as-page-paketler,
+	.as-page-hızlı-liste,
+	.as-features,
+	.as-branches,
+	.as-stats,
+	.as-amenities,
+	.as-testimonials,
+	.as-strip,
+	.as-steps,
+	.as-gallery,
+	.as-dash-stats,
+	.as-profil-liste {
+		grid-template-columns: minmax(0, 1fr) !important;
+	}
+
+	.as-page-card,
+	.as-feature,
+	.as-branch,
+	.as-testimonial,
+	.as-faq-item,
+	.as-amenity,
+	.as-step,
+	.as-uyelik-form,
+	.as-dash-stat {
+		padding: 16px !important;
+	}
+
+	.as-page-cards,
+	.as-page-paketler,
+	.as-features,
+	.as-branches,
+	.as-stats,
+	.as-amenities,
+	.as-testimonials,
+	.as-strip,
+	.as-steps,
+	.as-gallery {
+		gap: 12px !important;
+	}
+
+	.as-page-card .as-page-link,
+	.as-page-card .as-btn,
+	.as-branch .as-page-link,
+	.as-trainer-actions .as-btn {
+		margin-top: 12px !important;
+		max-width: 100% !important;
+		white-space: normal !important;
+	}
+}
+
+/* ---------- 4. Membership portal, tables, modals ---------- */
+@media (max-width: 900px) {
+	.as-dash-stats {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+	}
+
+	.as-dash-grid {
+		grid-template-columns: minmax(0, 1fr) !important;
+	}
+}
+
+@media (max-width: 600px) {
+	.as-dash-stats {
+		grid-template-columns: minmax(0, 1fr) !important;
+	}
+}
+
+.as-table-scroll {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	overflow-x: auto !important;
+	-webkit-overflow-scrolling: touch;
+	overscroll-behavior-x: contain;
+}
+
+.as-table-scroll .as-tablo {
+	min-width: 560px;
+}
+
+.asba-modal-card,
+.as-page-cta,
+.as-uyelik-form form,
+.as-bildirim {
+	max-width: 100%;
+}
+
+@media (max-width: 767px) {
+	.asba-modal {
+		padding: 0.5rem !important;
+	}
+
+	.asba-modal-card {
+		width: 94vw !important;
+		max-width: 94vw !important;
+		max-height: 85vh !important;
+		overflow-y: auto !important;
+	}
+
+	.asba-modal-actions {
+		flex-direction: column-reverse !important;
+	}
+
+	.asba-modal-actions .asba-btn {
+		width: 100% !important;
+	}
+
+	.as-takvim-sarmal,
+	.as-video,
+	.as-video-player {
+		max-width: 100%;
+	}
+
+	.as-bildirim {
+		grid-template-columns: minmax(0, 1fr) !important;
+	}
+
+	.as-bildirim-durum {
+		justify-self: start;
+	}
+}
+
+/* ---------- 5. Accessibility panel + footer ---------- */
+.a11y-toolbar-toggle {
+	width: 44px !important;
+	height: 44px !important;
+}
+
+.a11y-toolbar-panel {
+	width: calc(100vw - 24px) !important;
+	max-width: 340px !important;
+	max-height: 82vh !important;
+	overflow-y: auto !important;
+}
+
+.a11y-toolbar-panel.is-minimized {
+	max-height: none !important;
+	overflow: hidden !important;
+}
+
+@media (max-width: 767px) {
+	.site-footer .as-footer {
+		grid-template-columns: minmax(0, 1fr) !important;
+		gap: 1.25rem !important;
+	}
+
+	.as-footer-bottom {
+		flex-direction: column !important;
+		align-items: flex-start !important;
+		text-align: start;
+	}
+
+	html[dir="rtl"] .as-footer-bottom {
+		align-items: flex-start;
+		text-align: right;
+	}
+}
+
+html[dir="rtl"] .site-footer {
+	text-align: right !important;
+}
+
+html[dir="rtl"] .as-hamburger {
+	justify-self: start;
+}
+
+/* ---------- 6. Admin bar offset ----------
+   WordPress already prints `html { margin-top: 32px !important }` (46px on
+   mobile) when the admin bar is visible. The sticky header also had the
+   same offset, producing a 32px white strip between the two. Zero the html
+   margin and keep the sticky offset on the header itself so it stays flush
+   under #wpadminbar both before and after scrolling. */
+html {
+	margin-top: 0 !important;
+}
+
+body.admin-bar .site-header,
+body.admin-bar header.wp-block-template-part {
+	top: 32px !important;
+}
+
+@media screen and (max-width: 782px) {
+	body.admin-bar .site-header,
+	body.admin-bar header.wp-block-template-part {
+		top: 46px !important;
+	}
+}
+
+/* Dropdown parents must use the same vertical baseline as plain nav links. */
+header.site-header .site-navigation > li.menu-item-has-children > a,
+header.site-header ul.menu > li.menu-item-has-children > a {
+	display: inline-flex !important;
+	align-items: center !important;
+	line-height: 1.1 !important;
+}
+
+/* =========================================================
+   Mobile polish (320px / 425px) — TR / EN / AR
+   ========================================================= */
+
+/* 2. Breathing room at the bottom of the mobile navigation drawer. */
+.as-mobile-drawer {
+	padding-bottom: 28px !important;
+}
+
+/* 1. A11y drawer: keep it fully on-screen on narrow phones and stop the
+      floating trigger from covering the drawer's bottom "İletişim" link. */
+body.as-a11y-open .a11y-toolbar-toggle {
+	visibility: hidden !important;
+	opacity: 0 !important;
+	pointer-events: none !important;
+}
+
+@media (max-width: 480px) {
+	.a11y-toolbar-panel {
+		position: fixed !important;
+		left: 12px !important;
+		right: 12px !important;
+		bottom: 12px !important;
+		width: auto !important;
+		max-width: calc(100vw - 24px) !important;
+		max-height: 82vh !important;
+		overflow-y: auto !important;
+		padding: 14px !important;
+	}
+}
+
+/* 3. Membership cards: no double-edge offset, and room for the floating
+      accessibility trigger above the "Bilgileri Kaydet" button. */
+@media (max-width: 480px) {
+	.as-uyelik-alani,
+	.as-uyelik-form,
+	.as-dash-grid,
+	.as-dash-main,
+	.as-dash-side {
+		width: 100% !important;
+		max-width: 100% !important;
+		box-sizing: border-box !important;
+	}
+
+	.as-uyelik-alani,
+	.wp-block-post-content:has(.as-uyelik-alani) {
+		padding-bottom: 72px !important;
+	}
+}
+
+/* =========================================================
+   Homepage gallery + CTA polish (TR / EN / AR)
+   ========================================================= */
+
+/* CTA band sits directly under the photo showcase on a dark navy panel.
+   The subtitle must stay bright and fully opaque — the generic
+   .entry-content paragraph color was forcing dark slate (#334155) onto
+   it, which made it nearly invisible on the dark band. */
+.as-cta-text {
+	color: #e2e8f0 !important;
+	opacity: 1 !important;
+}
+
+/* ---------- Photo gallery slider controls (TR / EN / AR) ----------
+   These are the working prev/next controls for the gallery photos. They
+   were sitting against the bottom edge of the overflow:hidden stage and
+   got clipped; lift them fully inside the dark showcase panel and give
+   them crisp, high-contrast pill styling. Keep them clickable (z-index 20). */
+.as-carousel-3d {
+	overflow: visible !important;
+}
+
+.as-carousel-3d-nav,
+.as-carousel-3d-nav--prev,
+.as-carousel-3d-nav--next {
+	position: absolute !important;
+	bottom: 22px !important;
+	top: auto !important;
+	transform: none !important;
+	z-index: 20 !important;
+	overflow: visible !important;
+	background: rgba(15, 23, 42, 0.85) !important;
+	border: 1px solid rgba(255, 255, 255, 0.25) !important;
+	padding: 8px 14px !important;
+	border-radius: 999px !important;
+	color: #ffffff !important;
+	font-size: 1.05rem;
+	font-weight: 800;
+	line-height: 1 !important;
+	width: auto !important;
+	height: auto !important;
+	min-width: 44px;
+	min-height: 36px;
+	cursor: pointer;
+}
+
+.as-carousel-3d-nav--prev {
+	left: 24px !important;
+	right: auto !important;
+}
+
+.as-carousel-3d-nav--next {
+	right: 24px !important;
+	left: auto !important;
+}
+
+.as-carousel-3d-nav:hover,
+.as-carousel-3d-nav:focus-visible {
+	background: var(--as-orange) !important;
+	border-color: #ffffff !important;
+	color: #ffffff !important;
+}
+
+/* Gallery dots (where present) stay crisp and fully visible. */
+.as-carousel-3d .as-rotator-dot,
+.as-carousel-3d-dot {
+	background: rgba(15, 23, 42, 0.85) !important;
+	border: 1px solid rgba(255, 255, 255, 0.25) !important;
+	opacity: 1 !important;
+}
+
+.as-carousel-3d .as-rotator-dot.is-active,
+.as-carousel-3d-dot.is-active {
+	background: var(--as-orange) !important;
+	border-color: #ffffff !important;
+}
+
+/* =========================================================
+   Desktop header dropdown: hover bridge + smooth fade
+   (TR / EN / AR). The transparent ::before spans the visual gap
+   between the parent pill and the sub-menu so :hover never breaks.
+   ========================================================= */
+header.site-header .site-navigation > li.menu-item-has-children,
+header.site-header ul.menu > li.menu-item-has-children {
+	padding-bottom: 10px !important;
+	margin-bottom: -10px !important;
+}
+
+.site-header .menu-item-has-children > .sub-menu,
+.site-header .site-navigation .sub-menu,
+.site-header ul.menu .sub-menu {
+	display: flex !important;
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transition: opacity 0.16s ease, visibility 0.16s ease;
+}
+
+.site-header .menu-item-has-children > .sub-menu::before {
+	content: "";
+	position: absolute;
+	top: -16px;
+	left: 0;
+	right: 0;
+	height: 18px;
+	background: transparent;
+}
+
+.site-header .menu-item-has-children:hover > .sub-menu,
+.site-header .menu-item-has-children:focus-within > .sub-menu,
+.site-header .menu-item-has-children.is-open > .sub-menu,
+.site-header li:hover > .sub-menu,
+.site-header li:focus-within > .sub-menu {
+	opacity: 1;
+	visibility: visible;
+	pointer-events: auto;
+}
+
+html[dir="rtl"] .site-header .sub-menu,
+html[dir="rtl"] .site-header .site-navigation .sub-menu,
+body.rtl .site-header .sub-menu {
+	left: auto !important;
+	right: 0 !important;
+	text-align: right;
+}
+
+/* ---------- RTL sliders / arrows (Arabic, /ar/) ----------
+   Physical alignment never flips: left edge = left chevron (‹) = next in
+   RTL reading order (slides move left); right edge = right chevron (›) =
+   previous (slides move right). Inline forward-link arrows flip to point
+   left in Arabic text. */
+html[dir="rtl"] .as-rotator-nav,
+html[dir="rtl"] .as-carousel-3d-nav,
+body.rtl .as-rotator-nav,
+body.rtl .as-carousel-3d-nav {
+	direction: ltr;
+}
+
+html[dir="rtl"] .as-rotator-nav--prev,
+body.rtl .as-rotator-nav--prev {
+	left: 0.75rem !important;
+	right: auto !important;
+}
+
+html[dir="rtl"] .as-rotator-nav--next,
+body.rtl .as-rotator-nav--next {
+	right: 0.75rem !important;
+	left: auto !important;
+}
+
+html[dir="rtl"] .as-carousel-3d-nav--prev,
+body.rtl .as-carousel-3d-nav--prev {
+	left: 24px !important;
+	right: auto !important;
+}
+
+html[dir="rtl"] .as-carousel-3d-nav--next,
+body.rtl .as-carousel-3d-nav--next {
+	right: 24px !important;
+	left: auto !important;
+}
+
+html[dir="rtl"] .as-rotator-dots,
+body.rtl .as-rotator-dots {
+	direction: rtl;
+}
+
+html[dir="rtl"] .as-icon--arrow-right,
+body.rtl .as-icon--arrow-right {
+	transform: scaleX(-1);
+}
+
+/* =========================================================
+   Header language dropdown + hero spacing (TR / EN / AR)
+   ========================================================= */
+
+/* One compact pill instead of three full language pills. */
+.as-lang-dropdown { position: relative; }
+
+.as-lang-trigger {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	padding: 7px 12px !important;
+	border: 1px solid rgba(255, 255, 255, 0.2) !important;
+	border-radius: 999px !important;
+	background: rgba(255, 255, 255, 0.06) !important;
+	color: #ffffff !important;
+	font: inherit;
+	font-size: 0.8rem;
+	font-weight: 800;
+	line-height: 1;
+	cursor: pointer;
+	white-space: nowrap;
+	transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.as-lang-trigger:hover,
+.as-lang-trigger:focus-visible {
+	background: rgba(249, 115, 22, 0.2) !important;
+	border-color: rgba(249, 115, 22, 0.55) !important;
+	outline: 2px solid #38bdf8;
+	outline-offset: 2px;
+}
+
+.as-lang-globe { font-size: 0.95rem; line-height: 1; }
+.as-lang-code { letter-spacing: 0.04em; }
+.as-lang-chevron { font-size: 0.7rem; transition: transform 0.2s ease; }
+.as-lang-dropdown.is-open .as-lang-chevron { transform: rotate(180deg); }
+
+.as-lang-menu {
+	display: block !important;
+	position: absolute !important;
+	top: calc(100% + 10px) !important;
+	inset-inline-end: 0;
+	min-width: 140px;
+	margin: 0 !important;
+	padding: 0.45rem !important;
+	list-style: none !important;
+	background: rgba(15, 23, 42, 0.88) !important;
+	backdrop-filter: blur(18px) saturate(160%);
+	-webkit-backdrop-filter: blur(18px) saturate(160%);
+	border: 1px solid rgba(255, 255, 255, 0.16) !important;
+	border-radius: 14px !important;
+	box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transform: translateY(-6px);
+	transition: opacity 0.16s ease, visibility 0.16s ease, transform 0.16s ease;
+	z-index: 999;
+}
+
+.as-lang-dropdown.is-open .as-lang-menu,
+.as-lang-dropdown:hover .as-lang-menu,
+.as-lang-dropdown:focus-within .as-lang-menu {
+	opacity: 1;
+	visibility: visible;
+	pointer-events: auto;
+	transform: translateY(0);
+}
+
+/* Transparent bridge so the cursor can travel to a language link. */
+.as-lang-menu::before {
+	content: "";
+	position: absolute;
+	top: -12px;
+	left: 0;
+	right: 0;
+	height: 14px;
+	background: transparent;
+}
+
+.as-lang-menu a {
+	display: flex !important;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.5rem 0.6rem !important;
+	border: 0 !important;
+	border-radius: 9px !important;
+	background: transparent !important;
+	color: #e2e8f0 !important;
+	text-decoration: none !important;
+	font-size: 0.82rem;
+	font-weight: 600;
+	white-space: nowrap;
+	min-width: auto !important;
+}
+
+.as-lang-menu a:hover,
+.as-lang-menu a:focus-visible,
+.as-lang-menu li a[aria-current="true"] {
+	background: rgba(249, 115, 22, 0.2) !important;
+	color: #ffffff !important;
+	outline: 2px solid #38bdf8;
+	outline-offset: 1px;
+}
+
+.as-lang-menu li a[aria-current="true"] {
+	background: linear-gradient(120deg, #f97316, #ea580c) !important;
+}
+
+.as-lang-item-code {
+	margin-inline-start: auto;
+	font-size: 0.7rem;
+	opacity: 0.75;
+}
+
+.as-lang-check { color: #ffffff; font-weight: 900; }
+
+/* Hero copy sits near the top — no empty void above the eyebrow. */
+.as-hero-inner {
+	align-items: start !important;
+	padding-top: 36px !important;
+	padding-bottom: 44px !important;
+}
+
+.as-hero-eyebrow { margin-top: 0 !important; }
+
+@media (max-width: 992px) {
+	.as-hero-inner { padding-top: 24px !important; padding-bottom: 28px !important; }
+}

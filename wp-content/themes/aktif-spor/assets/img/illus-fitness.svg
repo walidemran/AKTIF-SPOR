@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Bireysel fitness illüstrasyonu">
+  <defs>
+    <radialGradient id="ftBg" cx="45%" cy="30%" r="90%"><stop offset="0" stop-color="#1E3A6E"/><stop offset="0.6" stop-color="#14315C"/><stop offset="1" stop-color="#080F1C"/></radialGradient>
+    <radialGradient id="ftSpot" cx="70%" cy="20%" r="45%"><stop offset="0" stop-color="#FF7A18" stop-opacity="0.4"/><stop offset="1" stop-color="#FF7A18" stop-opacity="0"/></radialGradient>
+    <filter id="sh"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope="0.4"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A52"/><stop offset="1" stop-color="#C2410C"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2740"/><stop offset="1" stop-color="#0A101E"/></linearGradient>
+    <linearGradient id="weight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AA7B8"/><stop offset="1" stop-color="#5B6B80"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="28" fill="url(#ftBg)"/>
+  <rect width="1200" height="800" rx="28" fill="url(#ftSpot)"/>
+  <rect x="0" y="620" width="1200" height="180" fill="url(#floor)"/>
+  <g stroke="#F4F6F9" stroke-opacity="0.14" stroke-width="3" fill="none">
+    <path d="M160 200h880v440H160z"/>
+    <path d="M160 640h880"/>
+  </g>
+  <!-- athlete -->
+  <g filter="url(#sh)">
+    <ellipse cx="360" cy="595" rx="44" ry="11" fill="#000" opacity="0.35"/>
+    <circle cx="360" cy="300" r="34" fill="url(#body)"/>
+    <path d="M320 348h80l22 140-40 10-22-96-22 96-40-10z" fill="url(#body)"/>
+    <path d="M338 498l-30 160 44 10 20-112 20 112 44-10-30-160z" fill="url(#body)"/>
+    <path d="M300 400h-60" stroke="url(#body)" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <path d="M420 400h60" stroke="url(#body)" stroke-width="18" stroke-linecap="round" fill="none"/>
+  </g>
+  <circle cx="360" cy="288" r="7" fill="#FFE8D6" opacity="0.7"/>
+  <!-- dumbbell -->
+  <g filter="url(#sh)">
+    <rect x="200" y="378" width="40" height="44" rx="6" fill="url(#weight)"/>
+    <rect x="220" y="392" width="260" height="16" rx="8" fill="url(#weight)"/>
+    <rect x="460" y="378" width="40" height="44" rx="6" fill="url(#weight)"/>
+    <rect x="180" y="370" width="16" height="60" rx="4" fill="#3A4A60"/>
+    <rect x="496" y="370" width="16" height="60" rx="4" fill="#3A4A60"/>
+  </g>
+  <!-- bench -->
+  <g filter="url(#sh)">
+    <rect x="740" y="490" width="280" height="30" rx="10" fill="url(#weight)"/>
+    <rect x="770" y="520" width="220" height="22" rx="8" fill="#3A4A60"/>
+    <rect x="800" y="542" width="160" height="18" rx="6" fill="#3A4A60"/>
+  </g>
+  <!-- barbell on bench -->
+  <g filter="url(#sh)">
+    <rect x="760" y="460" width="240" height="12" rx="6" fill="url(#weight)"/>
+    <circle cx="772" cy="466" r="14" fill="#5B6B80"/>
+    <circle cx="988" cy="466" r="14" fill="#5B6B80"/>
+  </g>
+  <g stroke="#FF7A18" stroke-opacity="0.12" stroke-width="2"><path d="M600 0l0 560"/></g>
+</svg>

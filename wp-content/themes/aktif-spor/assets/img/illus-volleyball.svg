@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Voleybol illüstrasyonu">
+  <defs>
+    <radialGradient id="vbBg" cx="50%" cy="25%" r="90%"><stop offset="0" stop-color="#1E3A6E"/><stop offset="0.6" stop-color="#14315C"/><stop offset="1" stop-color="#080F1C"/></radialGradient>
+    <radialGradient id="vbSpot" cx="50%" cy="10%" r="45%"><stop offset="0" stop-color="#7FA8E0" stop-opacity="0.4"/><stop offset="1" stop-color="#7FA8E0" stop-opacity="0"/></radialGradient>
+    <filter id="sh"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope="0.4"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A52"/><stop offset="1" stop-color="#C2410C"/></linearGradient>
+    <linearGradient id="bodyB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FC2F5"/><stop offset="1" stop-color="#3A6FB5"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2740"/><stop offset="1" stop-color="#0A101E"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="28" fill="url(#vbBg)"/>
+  <rect width="1200" height="800" rx="28" fill="url(#vbSpot)"/>
+  <rect x="0" y="640" width="1200" height="160" fill="url(#floor)"/>
+  <!-- net -->
+  <g stroke="#F4F6F9" stroke-opacity="0.5" stroke-width="4" fill="none" filter="url(#sh)">
+    <path d="M600 120v560"/>
+    <path d="M600 120l-70 560M600 120l70 560M600 120l-140 560M600 120l140 560"/>
+  </g>
+  <g stroke="#FF7A18" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M180 260l840-90"/>
+  </g>
+  <!-- athlete 1 -->
+  <g filter="url(#sh)">
+    <ellipse cx="330" cy="540" rx="44" ry="11" fill="#000" opacity="0.35"/>
+    <circle cx="330" cy="330" r="32" fill="url(#body)"/>
+    <path d="M292 374h76l18 128-38 10-18-90-18 90-38-10z" fill="url(#body)"/>
+    <path d="M312 508l-34 168 42 12 22-124 22 124 42-12-34-168z" fill="url(#body)"/>
+    <path d="M322 380l60-90" stroke="url(#body)" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <path d="M322 380l-30-60" stroke="url(#body)" stroke-width="14" stroke-linecap="round" fill="none"/>
+  </g>
+  <circle cx="330" cy="320" r="7" fill="#FFE8D6" opacity="0.7"/>
+  <!-- athlete 2 -->
+  <g filter="url(#sh)">
+    <ellipse cx="820" cy="540" rx="44" ry="11" fill="#000" opacity="0.35"/>
+    <circle cx="820" cy="330" r="32" fill="url(#bodyB)"/>
+    <path d="M782 374h76l18 128-38 10-18-90-18 90-38-10z" fill="url(#bodyB)"/>
+    <path d="M800 508l-34 168 42 12 22-124 22 124 42-12-34-168z" fill="url(#bodyB)"/>
+  </g>
+  <!-- ball -->
+  <g filter="url(#sh)">
+    <circle cx="430" cy="220" r="56" fill="#F4F6F9"/>
+    <path d="M374 220h112M430 164v112M402 184c24 22 24 72 0 92M458 184c-24 22-24 72 0 92" stroke="#0E1B2C" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="418" cy="200" rx="16" ry="7" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  <g stroke="#FF7A18" stroke-opacity="0.12" stroke-width="2"><path d="M430 0l-60 560"/><path d="M430 0l60 560"/></g>
+</svg>

@@ -1,0 +1,1384 @@
+# AKTİF SPOR Core translation.
+# Bu dosya otomatik üretilmiştir; elle düzenlemek için .po kullanın.
+msgid ""
+msgstr ""
+"Project-Id-Version: AKTİF SPOR Core\n"
+"POT-Creation-Date: 2026-11-14 00:00+0300\n"
+"PO-Revision-Date: 2026-11-14 00:00+0300\n"
+"Last-Translator: AKTİF SPOR\n"
+"Language-Team: Arabic\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: aktif-spor-core\n"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-assets.php:55 wordpress/wp-content/plugins/aktif-spor-core/includes/meta-boxes.php:178
+msgid "Görsel Seç"
+msgstr "اختيار صورة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-assets.php:56
+msgid "Bu görseli kullan"
+msgstr "استخدام هذه الصورة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-assets.php:58
+msgid "Görseli kaldır (ID: %s)"
+msgstr "إزالة الصورة (المعرف: %s)"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:23
+msgid "Bildirimler"
+msgstr "الإشعارات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:29 wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:79
+msgid "AKTİF SPOR Bildirimler"
+msgstr "إشعارات AKTİF SPOR"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:51
+msgid "Tüm yönetici bildirimleri okundu olarak işaretlendi."
+msgstr "تم تعليم جميع إشعارات الإدارة كمقروءة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:67
+msgid "Bildirim silindi."
+msgstr "تم حذف الإشعار."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:83
+msgid "%d okunmamış bildiriminiz var."
+msgstr "لديك %d إشعارات غير مقروءة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:90 wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:505
+msgid "Tümünü Okundu İşaretle"
+msgstr "تعليم الكل كمقروء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:97 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:996 wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:431
+msgid "Tarih"
+msgstr "التاريخ"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:98
+msgid "Tip"
+msgstr "النوع"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:99
+msgid "Mesaj"
+msgstr "الرسالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:100 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:929 wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:435
+msgid "Durum"
+msgstr "الحالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:101 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:997
+msgid "İşlem"
+msgstr "الإجراء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:106
+msgid "Henüz bildirim yok."
+msgstr "لا توجد إشعارات بعد."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:115
+msgid "Okunmamış"
+msgstr "غير مقروء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:117 wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:126 wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:516 wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:524
+msgid "Okundu"
+msgstr "مقروء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:133
+msgid "Bu bildirimi silmek istediğinize emin misiniz?"
+msgstr "هل أنت متأكد من حذف هذا الإشعار؟"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:134
+msgid "Sil"
+msgstr "حذف"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:163
+msgid "AKTİF SPOR: %d okunmamış bildiriminiz var. %s"
+msgstr "AKTİF SPOR: لديك %d إشعارات غير مقروءة. %s"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:165
+msgid "Bildirimleri görüntüle"
+msgstr "عرض الإشعارات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:247
+msgid "Yeni üye kaydı: %s (%s)"
+msgstr "تسجيل عضو جديد: %s (%s)"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:256
+msgid "AKTİF SPOR'a hoş geldiniz!"
+msgstr "مرحبًا بك في AKTİF SPOR!"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:259
+msgid "Merhaba %s,"
+msgstr "مرحبًا %s،"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:260
+msgid "AKTİF SPOR spor kompleksine üye olduğunuz için teşekkür ederiz. Profilinizi ve rezervasyonlarınızı yönetmek için giriş yapabilirsiniz."
+msgstr "شكرًا لانضمامك إلى مجمع AKTİF SPOR الرياضي. يمكنك تسجيل الدخول لإدارة ملفك الشخصي وحجوزاتك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:261
+msgid "Saygılarımızla,"
+msgstr "مع أطيب التحيات،"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:262
+msgid "AKTİF SPOR Ekibi"
+msgstr "فريق AKTİF SPOR"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:277
+msgid "Rezervasyonunuz onaylandı. Detaylar için profil sayfanızı ziyaret edin."
+msgstr "تم تأكيد حجزك. تفضل بزيارة صفحة ملفك الشخصي للتفاصيل."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:286
+msgid "Yeni rezervasyon onaylandı (ID: %d)."
+msgstr "تم تأكيد حجز جديد (المعرف: %d)."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:296
+msgid "Rezervasyon Onayı - AKTİF SPOR"
+msgstr "تأكيد الحجز - AKTİF SPOR"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:299
+msgid "Merhaba, rezervasyonunuz (ID: %d) başarıyla onaylanmıştır. Detaylar için profil sayfanızı kontrol edin."
+msgstr "مرحبًا، تم تأكيد حجزك (المعرف: %d) بنجاح. تحقق من صفحة ملفك الشخصي للتفاصيل."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:314
+msgid "Rezervasyonunuz iptal edildi. Detaylar için profil sayfanızı ziyaret edin."
+msgstr "تم إلغاء حجزك. تفضل بزيارة صفحة ملفك الشخصي للتفاصيل."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:323
+msgid "Rezervasyon iptal edildi (ID: %d)."
+msgstr "تم إلغاء الحجز (المعرف: %d)."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:332
+msgid "Rezervasyon İptali - AKTİF SPOR"
+msgstr "إلغاء الحجز - AKTİF SPOR"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:335
+msgid "Merhaba, rezervasyonunuz (ID: %d) iptal edilmiştir."
+msgstr "مرحبًا، تم إلغاء حجزك (المعرف: %d)."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:381
+msgid "Hesabınıza %d kredi eklendi."
+msgstr "تمت إضافة %d رصيد إلى حسابك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:392
+msgid "Üyeye %d kredi eklendi (Üye ID: %d)."
+msgstr "تمت إضافة %d رصيد للعضو (معرف العضو: %d)."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:402
+msgid "Kredi Eklendi - AKTİF SPOR"
+msgstr "تمت إضافة رصيد - AKTİF SPOR"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:405
+msgid "Merhaba, hesabınıza %d kredi eklendi. Yeni bakiyenizi profil sayfanızdan kontrol edebilirsiniz."
+msgstr "مرحبًا، تمت إضافة %d رصيد إلى حسابك. يمكنك التحقق من رصيدك الجديد في صفحة ملفك الشخصي."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:440
+msgid "Bildirimlerinizi işaretlemek için giriş yapmalısınız."
+msgstr "يجب تسجيل الدخول لتعليم إشعاراتك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:480
+msgid "Bildirimlerinizi görmek için lütfen giriş yapın."
+msgstr "يرجى تسجيل الدخول لعرض إشعاراتك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:499
+msgid "Bildirimlerim"
+msgstr "إشعاراتي"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:510
+msgid "Henüz bildiriminiz yok."
+msgstr "ليس لديك إشعارات بعد."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/admin-notifications.php:516
+msgid "Okunmadı"
+msgstr "غير مقروء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:23
+msgid "Rezervasyonunuz oluşturuldu."
+msgstr "تم إنشاء حجزك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:24
+msgid "Rezervasyon oluşturulamadı. Lütfen tekrar deneyin."
+msgstr "تعذر إنشاء الحجز. يرجى المحاولة مرة أخرى."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:25 wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:356 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:837
+msgid "Rezervasyon yapmak için giriş yapmalısınız."
+msgstr "يجب تسجيل الدخول لإجراء حجز."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:26 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:855
+msgid "Seçilen antrenör veya salon bulunamadı."
+msgstr "تعذر العثور على المدرب أو الصالة المحددة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:27
+msgid "Lütfen antrenör/salon, tarih ve saat seçin."
+msgstr "يرجى اختيار المدرب/الصالة والتاريخ والوقت."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:28
+msgid "Seçilen saat geçersiz. Lütfen takvimden bir saat seçin."
+msgstr "الوقت المحدد غير صالح. يرجى اختيار وقت من التقويم."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:29
+msgid "Seçilen tarih geçersiz. Rezervasyonlar en fazla 90 gün sonrası için yapılabilir."
+msgstr "التاريخ المحدد غير صالح. يمكن إجراء الحجوزات حتى 90 يومًا مقدمًا."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:30 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:871 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:927
+msgid "Geçmiş bir tarih veya saat için rezervasyon yapılamaz."
+msgstr "لا يمكن الحجز بتاريخ أو وقت ماضٍ."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:31 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:908
+msgid "Seçilen gün ve saat tesisin çalışma saatleri dışında."
+msgstr "اليوم والوقت المحددان خارج ساعات عمل المنشأة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:32 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:1010 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:1047
+msgid "Seçtiğiniz saat aralığı dolu. Lütfen başka bir saat seçin."
+msgstr "الفترة الزمنية التي اخترتها ممتلئة. يرجى اختيار وقت آخر."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:33 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:998
+msgid "Seçtiğiniz saatte yeterli hakem bulunmuyor. Lütfen hakem sayısını azaltın veya başka bir saat seçin."
+msgstr "لا يوجد عدد كافٍ من الحكام في الوقت المحدد. يرجى تقليل عدد الحكام أو اختيار وقت آخر."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:34
+msgid "Yetersiz kredi. Lütfen kredi bakiyenizi kontrol edin."
+msgstr "الرصيد غير كافٍ. يرجى التحقق من رصيدك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:35 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:936 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:37
+msgid "Üye kaydınız bulunamadı. Lütfen yöneticiyle iletişime geçin."
+msgstr "تعذر العثور على سجل عضويتك. يرجى التواصل مع الإدارة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:36 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:983 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:1053 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:1064
+msgid "Rezervasyon kaydedilemedi. Lütfen tekrar deneyin."
+msgstr "تعذر حفظ الحجز. يرجى المحاولة مرة أخرى."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:206 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:34
+msgid "İsteğiniz doğrulanamadı. Lütfen formu yeniden gönderin."
+msgstr "تعذر التحقق من طلبك. يرجى إعادة إرسال النموذج."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:338
+msgid "Salon Rezervasyonu"
+msgstr "حجز الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:339
+msgid "Kişisel Antrenörlük Seansı Rezervasyonu"
+msgstr "حجز جلسة تدريب شخصي"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:361 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:713
+msgid "Giriş Yap"
+msgstr "تسجيل الدخول"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:374
+msgid "Rezervasyon için üye kaydınız bulunamadı. Lütfen yöneticiyle iletişime geçin."
+msgstr "تعذر العثور على سجل عضويتك لإجراء الحجز. يرجى التواصل مع الإدارة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:387
+msgid "Rezervasyona açık salon bulunamadı."
+msgstr "لا توجد صالة متاحة للحجز."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:388
+msgid "Rezervasyona açık antrenör bulunamadı."
+msgstr "لا يوجد مدرب متاح للحجز."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:476 wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:55
+msgid "Salon"
+msgstr "الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:476 wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:22
+msgid "Antrenör"
+msgstr "المدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:481
+msgid "Süre"
+msgstr "المدة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:485 wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:537
+msgid "%d saat"
+msgstr "%d ساعات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:490
+msgid "%d dakika"
+msgstr "%d دقائق"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:497
+msgid "Hakem hizmeti"
+msgstr "خدمة الحكام"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:501 wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:556
+msgid "%d hakem"
+msgstr "%d حكام"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:504
+msgid "İstenmiyor"
+msgstr "غير مطلوب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:513
+msgid "Salon Seçimi"
+msgstr "اختيار الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:513
+msgid "Antrenör Seçimi"
+msgstr "اختيار المدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:524
+msgid "Hafta Başlangıcı"
+msgstr "بداية الأسبوع"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:530
+msgid "Kiralama Süresi"
+msgstr "مدة الإيجار"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:548 wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:986
+msgid "Hakem Hizmeti"
+msgstr "خدمة الحكام"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:550
+msgid "Hakem hizmeti istemiyorum"
+msgstr "لا أرغب في خدمة الحكام"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:568
+msgid "Takvimi Görüntüle"
+msgstr "عرض التقويم"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:577
+msgid "Takvim haftaları"
+msgstr "أسابيع التقويم"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:583
+msgid "Önceki Hafta"
+msgstr "الأسبوع السابق"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:599
+msgid "Sonraki Hafta"
+msgstr "الأسبوع التالي"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:619
+msgid "Uygun Saatler"
+msgstr "الأوقات المتاحة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:622
+msgid "Bu hafta için tanımlı çalışma saati bulunmuyor."
+msgstr "لا توجد ساعات عمل محددة لهذا الأسبوع."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:630
+msgid "%1$s — %2$s"
+msgstr "%1$s — %2$s"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:634
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:643
+msgid "Saat"
+msgstr "الوقت"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:658 wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:680
+msgid "Kapalı"
+msgstr "مغلق"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:676
+msgid "Geçti"
+msgstr "انتهى"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:677
+msgid "Dolu"
+msgstr "ممتلئ"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:678
+msgid "Hakem dolu"
+msgstr "الحكام ممتلئون"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:698
+msgid "Not (isteğe bağlı)"
+msgstr "ملاحظة (اختياري)"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:708
+msgid "Bu rezervasyonun kredi maliyeti: %1$d kredi. Mevcut bakiyeniz: %2$d kredi."
+msgstr "تكلفة هذا الحجز بالرصيد: %1$d رصيد. رصيدك الحالي: %2$d رصيد."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:718
+msgid "Rezervasyon bedelini kredi ile öde"
+msgstr "دفع قيمة الحجز بالرصيد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:722
+msgid "Kredi bakiyeniz yetersiz. Rezervasyonunuz resepsiyonda ödeme ile oluşturulacak."
+msgstr "رصيدك غير كافٍ. سيتم إنشاء حجزك مع الدفع في الاستقبال."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:727
+msgid "Bu rezervasyon kredi gerektirmiyor."
+msgstr "هذا الحجز لا يتطلب رصيدًا."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:731
+msgid "Rezervasyonu Tamamla"
+msgstr "إتمام الحجز"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php:733
+msgid "Bu hafta için uygun saat bulunmuyor; lütfen başka bir hafta seçin."
+msgstr "لا توجد أوقات متاحة هذا الأسبوع؛ يرجى اختيار أسبوع آخر."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:268
+msgid "Pazartesi"
+msgstr "الاثنين"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:269
+msgid "Salı"
+msgstr "الثلاثاء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:270
+msgid "Çarşamba"
+msgstr "الأربعاء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:271
+msgid "Perşembe"
+msgstr "الخميس"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:272
+msgid "Cuma"
+msgstr "الجمعة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:273
+msgid "Cumartesi"
+msgstr "السبت"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:274
+msgid "Pazar"
+msgstr "الأحد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:302
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:846
+msgid "Geçersiz rezervasyon türü."
+msgstr "نوع الحجز غير صالح."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:864
+msgid "Geçersiz rezervasyon tarihi."
+msgstr "تاريخ الحجز غير صالح."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:878
+msgid "Seçilen tarih çok ileride. Rezervasyonlar en fazla 90 gün sonrası için yapılabilir."
+msgstr "التاريخ المحدد بعيد جدًا. يمكن إجراء الحجوزات حتى 90 يومًا مقدمًا."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:887 wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:917
+msgid "Geçersiz rezervasyon saati."
+msgstr "وقت الحجز غير صالح."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:896
+msgid "Geçersiz rezervasyon süresi."
+msgstr "مدة الحجز غير صالحة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:945
+msgid "Rezervasyon tablosu bulunamadı. Eklenti etkinleştirilmelidir."
+msgstr "جدول الحجوزات غير موجود. يجب تفعيل الإضافة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:961
+msgid "Yetersiz kredi. Bu rezervasyon için %1$d kredi gerekli; bakiyeniz %2$d kredi."
+msgstr "الرصيد غير كافٍ. يتطلب هذا الحجز %1$d رصيد؛ رصيدك %2$d رصيد."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:1073
+msgid "Rezervasyon kredisi: %1$s (%2$s)"
+msgstr "رصيد الحجز: %1$s (%2$s)"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:1129
+msgid "Geçersiz rezervasyon durumu."
+msgstr "حالة الحجز غير صالحة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:1138
+msgid "Rezervasyon bulunamadı."
+msgstr "لم يتم العثور على الحجز."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php:1159
+msgid "Rezervasyon durumu güncellenemedi."
+msgstr "تعذر تحديث حالة الحجز."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:23
+msgid "Aktif"
+msgstr "نشط"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:24 wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:963
+msgid "Onay Bekliyor"
+msgstr "بانتظار الموافقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:25
+msgid "Pasif"
+msgstr "غير نشط"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:26 wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:966
+msgid "İptal Edildi"
+msgstr "ملغى"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:44
+msgid "Kadın"
+msgstr "أنثى"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:45
+msgid "Erkek"
+msgstr "ذكر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:46
+msgid "Belirtmek İstemiyorum"
+msgstr "أفضل عدم الإفصاح"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:303
+msgid "Üye kaydı için kullanıcı kimliği gerekli."
+msgstr "معرف المستخدم مطلوب لسجل العضوية."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:307
+msgid "Böyle bir kullanıcı bulunamadı."
+msgstr "لم يتم العثور على هذا المستخدم."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:313 wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:395
+msgid "Üye tablosu bulunamadı. Eklenti etkinleştirilmeli."
+msgstr "جدول الأعضاء غير موجود. يجب تفعيل الإضافة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:317
+msgid "Bu kullanıcı için zaten bir üye kaydı var."
+msgstr "يوجد بالفعل سجل عضوية لهذا المستخدم."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:355
+msgid "Üye kaydı eklenemedi."
+msgstr "تعذر إضافة سجل العضوية."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:389
+msgid "Üye kayıt kimliği gerekli."
+msgstr "معرف سجل العضوية مطلوب."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:399
+msgid "Üye kaydı bulunamadı."
+msgstr "لم يتم العثور على سجل العضوية."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:443
+msgid "Üye kaydı güncellenemedi."
+msgstr "تعذر تحديث سجل العضوية."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:504
+msgid "Üye bulunamadı."
+msgstr "لم يتم العثور على العضو."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:586 wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:630
+msgid "Kredi işlemi için üye kaydı bulunamadı."
+msgstr "لم يتم العثور على سجل عضوية لعملية الرصيد."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:603 wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:621
+msgid "Kredi bakiyesi güncellenemedi."
+msgstr "تعذر تحديث رصيد الحساب."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:637
+msgid "Yetersiz kredi. Mevcut bakiyeniz: %d kredi."
+msgstr "الرصيد غير كافٍ. رصيدك الحالي: %d رصيد."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:675 wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:684
+msgid "Kredi hareketi kaydedilemedi; işlem geri alındı."
+msgstr "تعذر تسجيل حركة الرصيد؛ تم التراجع عن العملية."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:716
+msgid "Geçerli bir kredi miktarı girilmedi."
+msgstr "لم يتم إدخال مبلغ رصيد صالح."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:796
+msgid "Üye"
+msgstr "عضو"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:964
+msgid "Onaylandı"
+msgstr "مؤكد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:965 wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:440
+msgid "Tamamlandı"
+msgstr "مكتمل"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:984
+msgid "Kişisel Antrenörlük Seansı"
+msgstr "جلسة تدريب شخصي"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:985
+msgid "Salon Kiralama"
+msgstr "استئجار صالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1029
+msgid "Ocak"
+msgstr "يناير"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1030
+msgid "Şubat"
+msgstr "فبراير"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1031
+msgid "Mart"
+msgstr "مارس"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1032
+msgid "Nisan"
+msgstr "أبريل"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1033
+msgid "Mayıs"
+msgstr "مايو"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1034
+msgid "Haziran"
+msgstr "يونيو"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1035
+msgid "Temmuz"
+msgstr "يوليو"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1036
+msgid "Ağustos"
+msgstr "أغسطس"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1037
+msgid "Eylül"
+msgstr "سبتمبر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1038
+msgid "Ekim"
+msgstr "أكتوبر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1039
+msgid "Kasım"
+msgstr "نوفمبر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1040
+msgid "Aralık"
+msgstr "ديسمبر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1067
+msgid "%1$d %2$s %3$d"
+msgstr "%1$d %2$s %3$d"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:1109
+msgid "%1$s, %2$s"
+msgstr "%1$s، %2$s"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:22
+msgid "Üyeliğiniz oluşturuldu. Hoş geldiniz!"
+msgstr "تم إنشاء عضويتك. مرحبًا بك!"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:23
+msgid "Girişiniz başarıyla tamamlandı."
+msgstr "تم تسجيل دخولك بنجاح."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:24
+msgid "E-posta adresi veya şifre hatalı."
+msgstr "البريد الإلكتروني أو كلمة المرور غير صحيحة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:25
+msgid "Girişiniz kapatıldı."
+msgstr "تم تسجيل خروجك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:26
+msgid "Profil bilgileriniz güncellendi."
+msgstr "تم تحديث معلومات ملفك الشخصي."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:27
+msgid "Bu e-posta adresiyle daha önce kayıt olunmuş."
+msgstr "تم التسجيل بهذا البريد الإلكتروني من قبل."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:28
+msgid "Bu telefon numarasıyla daha önce kayıt olunmuş."
+msgstr "تم التسجيل بهذا رقم الهاتف من قبل."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:29
+msgid "Geçerli bir e-posta adresi giriniz."
+msgstr "يرجى إدخال بريد إلكتروني صالح."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:30
+msgid "Şifreniz en az 8 karakter olmalıdır."
+msgstr "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:31
+msgid "Şifre alanları birbiriyle eşleşmiyor."
+msgstr "حقول كلمة المرور غير متطابقة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:32
+msgid "Devam etmek için Kişisel Verilerin Korunması metnini onaylamanız gerekmektedir."
+msgstr "يجب الموافقة على نص حماية البيانات الشخصية للمتابعة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:33
+msgid "Lütfen işaretli alanları doldurun."
+msgstr "يرجى ملء الحقول المحددة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:35
+msgid "Bu işlemi gerçekleştirmek için giriş yapmalısınız."
+msgstr "يجب تسجيل الدخول لتنفيذ هذا الإجراء."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:36
+msgid "Bu işlemi gerçekleştirmek için oturumu kapatın."
+msgstr "يرجى تسجيل الخروج لتنفيذ هذا الإجراء."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:38
+msgid "Profil bilgileri kaydedilemedi."
+msgstr "تعذر حفظ معلومات الملف الشخصي."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:39
+msgid "Paket satın alma başarılı. Krediler hesabınıza eklendi."
+msgstr "تم شراء الباقة بنجاح. تمت إضافة الرصيد إلى حسابك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:40
+msgid "Paket satın alınamadı. Lütfen tekrar deneyin."
+msgstr "تعذر شراء الباقة. يرجى المحاولة مرة أخرى."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:41
+msgid "Paket satın alma kredileriniz hesabınıza eklendi; ancak kayıt güncellenemedi. Lütfen yöneticiyle iletişime geçin."
+msgstr "تمت إضافة رصيد الشراء إلى حسابك، ولكن تعذر تحديث السجل. يرجى التواصل مع الإدارة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:42
+msgid "Seçilen paket bulunamadı."
+msgstr "تعذر العثور على الباقة المحددة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:551
+msgid "Üyelik Kaydı"
+msgstr "تسجيل العضوية"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:564
+msgid "Üyelik kaydı için önce oturumu kapatın."
+msgstr "يرجى تسجيل الخروج قبل تسجيل عضوية جديدة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:577 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:805 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:835
+msgid "Ad Soyad"
+msgstr "الاسم الكامل"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:582 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:698 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:806
+msgid "E-posta Adresi"
+msgstr "البريد الإلكتروني"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:587 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:807 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:840
+msgid "Telefon Numarası"
+msgstr "رقم الهاتف"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:592 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:808 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:845
+msgid "Doğum Tarihi"
+msgstr "تاريخ الميلاد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:597 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:809 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:850
+msgid "Cinsiyet"
+msgstr "الجنس"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:599 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:852
+msgid "Seçiniz"
+msgstr "اختر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:607 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:703
+msgid "Şifre"
+msgstr "كلمة المرور"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:609
+msgid "En az 8 karakter olmalıdır."
+msgstr "يجب أن تتكون من 8 أحرف على الأقل."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:613
+msgid "Şifre (Tekrar)"
+msgstr "كلمة المرور (تأكيد)"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:618 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:810 wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:860
+msgid "Acil Durum İletişim Kişisi"
+msgstr "جهة الاتصال في حالات الطوارئ"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:628
+msgid "Kişisel Verilerin Korunması metnini okudum, onaylıyorum. (%s)"
+msgstr "قرأت نص حماية البيانات الشخصية وأوافق عليه. (%s)"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:629
+msgid "KVKK Aydınlatma Metni"
+msgstr "إشعار حماية البيانات الشخصية"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:636
+msgid "Üye Ol"
+msgstr "إنشاء حساب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:664
+msgid "Üye Girişi"
+msgstr "تسجيل دخول الأعضاء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:677
+msgid "Oturumunuz açık. Üye alanına erişmek için aşağıdaki bağlantıyı kullanabilirsiniz."
+msgstr "أنت مسجل الدخول. يمكنك استخدام الرابط أدناه للوصول إلى منطقة الأعضاء."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:683
+msgid "Üye Alanı"
+msgstr "منطقة الأعضاء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:709
+msgid "Beni hatırla"
+msgstr "تذكرني"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:717
+msgid "Şifremi Unuttum"
+msgstr "نسيت كلمة المرور"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:749
+msgid "Oturumu Kapat"
+msgstr "تسجيل الخروج"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:786
+msgid "Üye alanını görmek için giriş yapın."
+msgstr "سجّل الدخول لعرض منطقة الأعضاء."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:791
+msgid "Üye Profilim"
+msgstr "ملفي الشخصي"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:804
+msgid "Üye No"
+msgstr "رقم العضوية"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:811
+msgid "Üyelik Durumu"
+msgstr "حالة العضوية"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:812
+msgid "Kredi Bakiyesi"
+msgstr "رصيد الحساب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:813
+msgid "Kayıt Tarihi"
+msgstr "تاريخ التسجيل"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:827
+msgid "Profil Bilgilerimi Güncelle"
+msgstr "تحديث معلومات ملفي"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:865
+msgid "Adres"
+msgstr "العنوان"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:870
+msgid "Bilgileri Kaydet"
+msgstr "حفظ المعلومات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:897
+msgid "Rezervasyonlarınızı görmek için giriş yapın."
+msgstr "سجّل الدخول لعرض حجوزاتك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:902
+msgid "Rezervasyonlarım"
+msgstr "حجوزاتي"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:913
+msgid "Henüz rezervasyonunuz bulunmuyor."
+msgstr "ليس لديك حجوزات بعد."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:923
+msgid "Rezervasyon Listesi"
+msgstr "قائمة الحجوزات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:926
+msgid "Tür"
+msgstr "النوع"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:927
+msgid "Başlangıç"
+msgstr "البداية"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:928
+msgid "Bitiş"
+msgstr "النهاية"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:930 wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:433
+msgid "Kredi"
+msgstr "الرصيد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:966
+msgid "Kredi bakiyenizi görmek için giriş yapın."
+msgstr "سجّل الدخول لعرض رصيدك."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:972
+msgid "Kredi Bakiyem"
+msgstr "رصيد حسابي"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:984
+msgid "Kredi Bakiyeniz: %d kredi"
+msgstr "رصيدك: %d رصيد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:993
+msgid "Kredi Hareketleri"
+msgstr "حركات الرصيد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:998
+msgid "Miktar"
+msgstr "المبلغ"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php:999
+msgid "Bakiye"
+msgstr "الرصيد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-boxes.php:17
+msgid "Antrenör Bilgileri"
+msgstr "معلومات المدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-boxes.php:18
+msgid "Salon Bilgileri"
+msgstr "معلومات الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-boxes.php:19
+msgid "Paket Bilgileri"
+msgstr "معلومات الباقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-boxes.php:184
+msgid "Görseli Kaldır"
+msgstr "إزالة الصورة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-boxes.php:224
+msgid "Görseli kaldır"
+msgstr "إزالة الصورة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-boxes.php:232
+msgid "Fotoğraf Ekle"
+msgstr "إضافة صورة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:24
+msgid "Antrenör Fotoğrafı"
+msgstr "صورة المدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:25
+msgid "Antrenör profilinde kullanılacak fotoğrafı medya kitaplığından seçin."
+msgstr "اختر الصورة التي ستُستخدم في ملف المدرب من مكتبة الوسائط."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:31
+msgid "Uzmanlık Alanları"
+msgstr "مجالات التخصص"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:32
+msgid "Birden fazla uzmanlığı virgülle ayırarak yazın. Örnek: Basketbol, Voleybol"
+msgstr "افصل بين التخصصات المتعددة بفواصل. مثال: كرة السلة، الكرة الطائرة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:38
+msgid "Özgeçmiş"
+msgstr "السيرة الذاتية"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:39
+msgid "Antrenörün eğitim ve deneyim bilgileri."
+msgstr "معلومات تعليم المدرب وخبرته."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:45
+msgid "Sertifikalar"
+msgstr "الشهادات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:46
+msgid "Her satıra bir sertifika yazın."
+msgstr "اكتب شهادة واحدة في كل سطر."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:54
+msgid "Salon Türü"
+msgstr "نوع الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:55
+msgid "Salonun kullanıldığı branş."
+msgstr "الرياضة التي تُستخدم فيها الصالة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:62
+msgid "Kapasite"
+msgstr "السعة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:63
+msgid "Salonun aynı anda kullanabileceği kişi sayısı."
+msgstr "عدد الأشخاص الذين يمكن للصالة استيعابهم في الوقت نفسه."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:69
+msgid "Salon Fotoğrafları"
+msgstr "صور الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:70
+msgid "Salonun fotoğraflarını medya kitaplığından ekleyin."
+msgstr "أضف صور الصالة من مكتبة الوسائط."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:78
+msgid "Fiyat (TL)"
+msgstr "السعر (TL)"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:79
+msgid "Paketin toplam ücreti."
+msgstr "السعر الإجمالي للباقة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:85
+msgid "Seans Sayısı"
+msgstr "عدد الجلسات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:86
+msgid "Pakete dâhil olan seans adedi."
+msgstr "عدد الجلسات المشمولة في الباقة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:92
+msgid "Açıklama"
+msgstr "الوصف"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:93
+msgid "Paketin kısa tanımı."
+msgstr "وصف قصير للباقة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:255
+msgid "Basketbol"
+msgstr "كرة السلة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:256
+msgid "Voleybol"
+msgstr "الكرة الطائرة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:257
+msgid "Çok Amaçlı Salon"
+msgstr "صالة متعددة الأغراض"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/meta-fields.php:258
+msgid "Diğer"
+msgstr "أخرى"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:21 wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:32
+msgid "Antrenörler"
+msgstr "المدربون"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:23 wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:26
+msgid "Yeni Antrenör"
+msgstr "مدرب جديد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:24
+msgid "Yeni Antrenör Ekle"
+msgstr "إضافة مدرب جديد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:25
+msgid "Antrenörü Düzenle"
+msgstr "تعديل المدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:27
+msgid "Antrenörü Görüntüle"
+msgstr "عرض المدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:28
+msgid "Antrenör Ara"
+msgstr "بحث عن مدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:29
+msgid "Antrenör bulunamadı."
+msgstr "لم يتم العثور على مدربين."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:30
+msgid "Antrenör çöp kutusunda bulunamadı."
+msgstr "لم يتم العثور على مدربين في سلة المهملات."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:31
+msgid "Tüm Antrenörler"
+msgstr "كل المدربين"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:33
+msgid "Antrenör Görseli"
+msgstr "صورة المدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:34
+msgid "Antrenör görselini ayarla"
+msgstr "تعيين صورة المدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:35
+msgid "Antrenör görselini kaldır"
+msgstr "إزالة صورة المدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:36
+msgid "Bu görseli antrenör görseli olarak kullan"
+msgstr "استخدام هذه الصورة كصورة للمدرب"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:37
+msgid "Antrenör yayımlandı."
+msgstr "تم نشر المدرب."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:38
+msgid "Antrenör güncellendi."
+msgstr "تم تحديث المدرب."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:54 wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:65
+msgid "Salonlar"
+msgstr "الصالات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:56 wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:59
+msgid "Yeni Salon"
+msgstr "صالة جديدة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:57
+msgid "Yeni Salon Ekle"
+msgstr "إضافة صالة جديدة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:58
+msgid "Salonu Düzenle"
+msgstr "تعديل الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:60
+msgid "Salonu Görüntüle"
+msgstr "عرض الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:61
+msgid "Salon Ara"
+msgstr "بحث عن صالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:62
+msgid "Salon bulunamadı."
+msgstr "لم يتم العثور على صالات."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:63
+msgid "Salon çöp kutusunda bulunamadı."
+msgstr "لم يتم العثور على صالات في سلة المهملات."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:64
+msgid "Tüm Salonlar"
+msgstr "كل الصالات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:66
+msgid "Salon Görseli"
+msgstr "صورة الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:67
+msgid "Salon görselini ayarla"
+msgstr "تعيين صورة الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:68
+msgid "Salon görselini kaldır"
+msgstr "إزالة صورة الصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:69
+msgid "Bu görseli salon görseli olarak kullan"
+msgstr "استخدام هذه الصورة كصورة للصالة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:70
+msgid "Salon yayımlandı."
+msgstr "تم نشر الصالة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:71
+msgid "Salon güncellendi."
+msgstr "تم تحديث الصالة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:87 wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:98
+msgid "Paketler"
+msgstr "الباقات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:88 wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:430
+msgid "Paket"
+msgstr "الباقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:89 wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:92
+msgid "Yeni Paket"
+msgstr "باقة جديدة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:90
+msgid "Yeni Paket Ekle"
+msgstr "إضافة باقة جديدة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:91
+msgid "Paketi Düzenle"
+msgstr "تعديل الباقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:93
+msgid "Paketi Görüntüle"
+msgstr "عرض الباقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:94
+msgid "Paket Ara"
+msgstr "بحث عن باقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:95 wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:337
+msgid "Paket bulunamadı."
+msgstr "لم يتم العثور على باقات."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:96
+msgid "Paket çöp kutusunda bulunamadı."
+msgstr "لم يتم العثور على باقات في سلة المهملات."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:97
+msgid "Tüm Paketler"
+msgstr "كل الباقات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:99
+msgid "Paket Görseli"
+msgstr "صورة الباقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:100
+msgid "Paket görselini ayarla"
+msgstr "تعيين صورة الباقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:101
+msgid "Paket görselini kaldır"
+msgstr "إزالة صورة الباقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:102
+msgid "Bu görseli paket görseli olarak kullan"
+msgstr "استخدام هذه الصورة كصورة للباقة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:103
+msgid "Paket yayımlandı."
+msgstr "تم نشر الباقة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/post-types.php:104
+msgid "Paket güncellendi."
+msgstr "تم تحديث الباقة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:93
+msgid "Satın alma tablosu bulunamadı. Eklenti etkinleştirilmeli."
+msgstr "جدول المشتريات غير موجود. يجب تفعيل الإضافة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:115
+msgid "Satın alma kaydı eklenemedi."
+msgstr "تعذر إضافة سجل الشراء."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:269
+msgid "Paket Satın Alma: %s"
+msgstr "شراء باقة: %s"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:319
+msgid "Bu paketi satın almak için giriş yapmanız gerekmektedir."
+msgstr "يجب تسجيل الدخول لشراء هذه الباقة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:328
+msgid "Satın alma işlemi için üye kaydınız bulunamadı. Lütfen yöneticiyle iletişime geçin."
+msgstr "تعذر العثور على سجل عضويتك لإتمام الشراء. يرجى التواصل مع الإدارة."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:357
+msgid "Bu paket %1$d seans içerir. Fiyat: %2$s TL."
+msgstr "تتضمن هذه الباقة %1$d جلسات. السعر: %2$s TL."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:367
+msgid "Mevcut kredi bakiyeniz: %d kredi."
+msgstr "رصيدك الحالي: %d رصيد."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:380
+msgid "Satın Al"
+msgstr "اشترِ الآن"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:407
+msgid "Satın alınan paketlerinizi görmek için giriş yapın."
+msgstr "سجّل الدخول لعرض الباقات التي اشتريتها."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:412
+msgid "Satın Alımlarım"
+msgstr "مشترياتي"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:421
+msgid "Henüz satın alımınız bulunmuyor."
+msgstr "ليس لديك مشتريات بعد."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:428
+msgid "Satın Alım Listesi"
+msgstr "قائمة المشتريات"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:432
+msgid "Seans"
+msgstr "الجلسة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:434
+msgid "Fiyat"
+msgstr "السعر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:441
+msgid "Beklemede"
+msgstr "قيد الانتظار"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:442
+msgid "Başarısız"
+msgstr "فشل"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/purchases.php:451
+msgid "%1$s TL"
+msgstr "%1$s TL"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/members.php:25
+msgid "Askıda"
+msgstr "معلّق"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/bookings.php
+msgid "Üyeliğiniz askıda olduğu için yeni rezervasyon yapamazsınız. Lütfen yöneticiyle iletişime geçin."
+msgstr "لا يمكنك إجراء حجز جديد لأن عضويتك معلّقة. يرجى التواصل مع المدير."
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/membership-forms.php
+msgid "Yönetici Yönetim Paneli"
+msgstr "لوحة تحكم المدير"
+
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Pzt"
+msgstr "الاثنين"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Sal"
+msgstr "الثلاثاء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Çar"
+msgstr "الأربعاء"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Per"
+msgstr "الخميس"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Cum"
+msgstr "الجمعة"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Cmt"
+msgstr "السبت"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Paz"
+msgstr "الأحد"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Oca"
+msgstr "يناير"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Şub"
+msgstr "فبراير"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Mar"
+msgstr "مارس"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Nis"
+msgstr "أبريل"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "May"
+msgstr "مايو"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Haz"
+msgstr "يونيو"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Tem"
+msgstr "يوليو"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Ağu"
+msgstr "أغسطس"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Eyl"
+msgstr "سبتمبر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Eki"
+msgstr "أكتوبر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Kas"
+msgstr "نوفمبر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Ara"
+msgstr "ديسمبر"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Müsait"
+msgstr "متاح"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "%d Müsait"
+msgstr "%d متاح"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Seçilen Zaman"
+msgstr "الوقت المختار"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Bu tarihte uygun seans bulunmamaktadır"
+msgstr "لا توجد جلسات متاحة في هذا التاريخ"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Günler"
+msgstr "الأيام"
+
+#: wordpress/wp-content/plugins/aktif-spor-core/includes/booking-forms.php
+msgid "Bireysel Antrenman"
+msgstr "تدريب فردي"

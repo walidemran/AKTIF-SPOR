@@ -1,0 +1,49 @@
+/*
+Theme Name: AKTİF SPOR
+Theme URI: http://localhost/wordpress/
+Description: AKTİF SPOR spor kompleksi web sitesi için özel alt temadır. Twenty Twenty-Five ana temasının üzerine Türkçe arayüz, erişilebilirlik ve AKTİF SPOR kimliği ekler.
+Author: AKTİF SPOR
+Author URI: http://localhost/wordpress/
+Template: twentytwentyfive
+Version: 1.7.0
+Requires at least: 6.4
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: aktif-spor
+ * Domain Path: /languages
+*/
+
+/* Bu dosyanın altına özel stiller eklenebilir. */
+
+/* Erişilebilirlik: Twenty Twenty-Five / WordPress çekirdeği "İçeriğe atla"
+   (skip link) bağlantısını blok şablonuna otomatik olarak ekler; bu tema
+   yalnızca odak göstergesini güçlendirir. */
+
+/* Klavye kullanıcıları için görünür odak göstergesi. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+	outline: 3px solid #C2410C;
+	outline-offset: 2px;
+	border-radius: 2px;
+}
+
+/* Hareketi azaltma tercihine saygı göster. */
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* Metin boyutlandırma: gövde yazısı göreli birimde tutulur, satır yüksekliği ferah. */
+body {
+	font-size: 1rem;
+	line-height: 1.6;
+}

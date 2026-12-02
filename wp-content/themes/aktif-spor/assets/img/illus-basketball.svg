@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Basketbol illüstrasyonu">
+  <defs>
+    <radialGradient id="bbBg" cx="40%" cy="30%" r="90%">
+      <stop offset="0" stop-color="#1E3A6E"/>
+      <stop offset="0.6" stop-color="#14315C"/>
+      <stop offset="1" stop-color="#080F1C"/>
+    </radialGradient>
+    <radialGradient id="bbSpot" cx="75%" cy="15%" r="50%">
+      <stop offset="0" stop-color="#FF7A18" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#FF7A18" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope="0.4"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A52"/><stop offset="1" stop-color="#C2410C"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2740"/><stop offset="1" stop-color="#0A101E"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="28" fill="url(#bbBg)"/>
+  <rect width="1200" height="800" rx="28" fill="url(#bbSpot)"/>
+  <rect x="0" y="600" width="1200" height="200" fill="url(#floor)"/>
+  <g stroke="#F4F6F9" stroke-opacity="0.16" stroke-width="3" fill="none">
+    <path d="M120 360h960v440"/>
+    <path d="M600 360v440"/>
+    <path d="M300 360c0 120 130 200 300 200s300-80 300-200"/>
+    <circle cx="600" cy="470" r="90"/>
+  </g>
+  <!-- hoop -->
+  <g stroke="#FF7A18" stroke-width="8" fill="none" stroke-linecap="round" filter="url(#sh)">
+    <path d="M900 120v150"/>
+    <rect x="800" y="150" width="160" height="110" rx="10" stroke="#F4F6F9" stroke-opacity="0.7" stroke-width="5" fill="none"/>
+    <path d="M780 170h240v120h-90"/>
+    <path d="M900 170v120"/>
+  </g>
+  <!-- athlete -->
+  <g filter="url(#sh)">
+    <ellipse cx="360" cy="585" rx="44" ry="11" fill="#000" opacity="0.35"/>
+    <circle cx="360" cy="300" r="32" fill="url(#body)"/>
+    <path d="M320 346h80l22 138-40 10-22-96-22 96-40-10z" fill="url(#body)"/>
+    <path d="M338 494l-30 150 44 10 20-108 20 108 44-10-30-150z" fill="url(#body)"/>
+    <path d="M356 400l70-40" stroke="url(#body)" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <path d="M356 400l-30-90" stroke="url(#body)" stroke-width="14" stroke-linecap="round" fill="none"/>
+  </g>
+  <circle cx="360" cy="290" r="7" fill="#FFE8D6" opacity="0.7"/>
+  <!-- ball -->
+  <g filter="url(#sh)">
+    <circle cx="470" cy="330" r="46" fill="#FF7A18"/>
+    <path d="M424 330h92M470 284v92M446 296c26 22 26 46 0 68M494 296c-26 22-26 46 0 68" stroke="#0E1B2C" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="460" cy="312" rx="12" ry="5" fill="#FFE8D6" opacity="0.5"/>
+  </g>
+  <!-- light rays -->
+  <g stroke="#FF7A18" stroke-opacity="0.12" stroke-width="2"><path d="M470 0l-40 560"/><path d="M470 0l40 560"/></g>
+</svg>
